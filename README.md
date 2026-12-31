@@ -2,9 +2,9 @@
 
 Code and data for the article of this title. It asks how many independent chances to survive *k* initially active sites (seeds) give a subcritical lattice contagion. Neighboring sites often owe their survival to the same activity; the sets of starting sites that share a surviving contagion are called *ancestor clusters*. A large compact cluster of *k* seeds therefore becomes extinct like *k*/*m* widely separated ones, where *m* is the mean size of an ancestor cluster. The simulations measure this effective number of seeds and the placement effect *y* = 1 − E[*T*<sub>C</sub>]/E[*T*<sub>R</sub>], the relative difference of the mean extinction times from a clustered (C) and a random (R) start, and compare them with predictions from sampled ancestor clusters. Two models are used: the contact process, and a contagion carried by moving packets on a torus with eight neighbors per site, in which a packet's contamination persists, weakens or is canceled at further active sites.
 
-The repository contains the simulator, the definition and the statistical analysis of all simulations of the paper (its Tables II and III), a condensed record of the simulation runs, the values behind the figures and tables, and the numbers quoted in the text with their calculation. It contains no code that draws figures or typesets tables.
+The repository contains the simulator, the definition and the statistical analysis of all simulations of the paper (its Tables II and III and the starts of equal perimeter of its Appendix D), a condensed record of the simulation runs, the values behind the figures and tables, and the numbers quoted in the text with their calculation. It contains no code that draws figures or typesets tables.
 
-| Simulations (Tables II and III of the paper) | Code | Data and results |
+| Simulations (Tables II and III and Appendix D of the paper) | Code | Data and results |
 |---|---|---|
 | main comparison, distance matching, first-step arrivals; critical points; calibration of *f* | `analysis/`, experiment `main` | `data/main/`, `results/summaries/` |
 | discounting rules (eleven rules) | `analysis/`, experiment `discount` | `data/discount/`, `results/summaries/` |
@@ -14,6 +14,7 @@ The repository contains the simulator, the definition and the statistical analys
 | time course of FADE<sub>δ</sub>, COIN<sub>δ</sub>, COIN<sub>tot</sub> | `calibrated_equal/`, group `D` | `results/calibrated_equal/` |
 | COIN, XOR, FADE, LOSS at the adoption probability matched for OR | `calibrated_equal/`, group `E` | `results/calibrated_equal/` |
 | all simulations of Table III: single active sites, fully active lattices, shapes of ancestor clusters, dual process, clustered and random starts with up to 16,384 sites; contact process | `ancestor_clusters/` | `results/ancestor_clusters/` |
+| starts of 256 sites with equal perimeter and equal numbers of neighbors (Sec. IV D, Appendix D, Table VII); contact process | `equal_perimeter/` | `results/equal_perimeter/` |
 
 ## Quick check
 
@@ -32,10 +33,11 @@ OMP_NUM_THREADS=4 bash check.sh
 - rebuilds the summaries of these two experiments (`results/summaries/`), the values of Figs. 3(a), 3(c), 12(a), 12(b) and 17(a) in `results/figure_values/` and the index `results/numbers_in_text.csv`, and compares them with the stored files. The index entries of the other simulations are read from the supplied `results/timing_scope/`, `results/calibrated_equal/` and `results/ancestor_clusters/`, which the quick check does not recompute; the values of Figs. 1, 2, 4, 6, 8 and 9 are not recomputed either;
 - tests the cell definitions of `calibrated_equal/` (78 argument lists, and three cells with very few runs that are not runs of the paper);
 - tests the programs of `ancestor_clusters/` with small simulator calls of its own (duality, limiting cases, direct counts);
+- tests the program and the analysis of `equal_perimeter/`: the geometry of the starts, overlap numbers against direct counts, the same runs as `contact_process`, and the estimators on constructed outputs;
 - tests the estimates of quantiles and effective numbers of seeds on constructed distributions, and the consistency of the supplied tables, among them the shift at all 567 quantiles and the predicted squares of Fig. 6(a);
 - repeats fifteen original simulator calls that take little time and compares the SHA-256 of their output: eight of the main and the discount experiment, the three cheapest calls of the timing-and-scope experiment (preliminary scans of group `S`), and four calls of `ancestor_clusters/`.
 
-It does not repeat the experiments, the resampling behind the stored standard errors, or the analysis of `timing_scope/`, `calibrated_equal/` and `ancestor_clusters/`. For those see "Full rerun" and the three sections after it; any other original call can be repeated with `analysis/rerun.py`, `timing_scope/check_cells.py` and `ancestor_clusters/run.py check`, and `timing_scope/run_tests.sh` tests the estimators of the later simulations.
+It does not repeat the experiments, the resampling behind the stored standard errors, or the analysis of `timing_scope/`, `calibrated_equal/`, `ancestor_clusters/` and `equal_perimeter/`. For those see "Full rerun" and the four sections after it; any other original call can be repeated with `analysis/rerun.py`, `timing_scope/check_cells.py` and `ancestor_clusters/run.py check`, and `timing_scope/run_tests.sh` tests the estimators of the later simulations.
 
 ## Your own runs or settings
 
@@ -70,6 +72,7 @@ The other scripts in `analysis/` work on the experiments of the paper: they expe
 | `timing_scope/` | timing-and-scope experiment (groups `M`, `W`, `K`, `S`, `G`, `N`): definition, runs, analysis and tests |
 | `calibrated_equal/` | time course of the calibrated rules and runs at equal adoption probability (groups `D`, `E`): definition, runs, analysis and tests |
 | `ancestor_clusters/` | contact process, geometric factor, predictions from ancestor clusters and effective numbers of seeds: programs, runs, analysis and tests |
+| `equal_perimeter/` | starts of equal perimeter in the contact process: program, runs, analysis and tests |
 | `tests/` | tests of the simulator and of the analysis |
 | `data/` | condensed simulation records, one folder per experiment and setting |
 | `results/summaries/` | every value and interval of the main and the discount experiment |
@@ -77,6 +80,7 @@ The other scripts in `analysis/` work on the experiments of the paper: they expe
 | `results/timing_scope/` | results of the timing-and-scope experiment |
 | `results/calibrated_equal/` | results of groups `D` and `E` |
 | `results/ancestor_clusters/` | results of `ancestor_clusters/` |
+| `results/equal_perimeter/` | results of `equal_perimeter/` |
 | `results/numbers_in_text.csv` | numbers quoted in the main text and Table V, and selected numbers of the appendices and the Supplemental Material, with their place (section, figure or table), source file, column and calculation |
 
 ## Names
@@ -114,7 +118,7 @@ The columns `extinction_exponent_C` and `extinction_exponent_R` of `series` are 
 
 ## Where to find the values of the paper
 
-Paths are relative to `results/`; `S/` stands for `summaries/`, `T/` for `timing_scope/`, `C/` for `calibrated_equal/`, `A/` for `ancestor_clusters/`, `F/` for `figure_values/`. "S" before the number of a figure or table refers to the Supplemental Material.
+Paths are relative to `results/`; `S/` stands for `summaries/`, `T/` for `timing_scope/`, `C/` for `calibrated_equal/`, `A/` for `ancestor_clusters/`, `P/` for `equal_perimeter/`, `F/` for `figure_values/`. "S" before the number of a figure or table refers to the Supplemental Material.
 
 | Paper | Files |
 |---|---|
@@ -138,11 +142,12 @@ Paths are relative to `results/`; `S/` stands for `summaries/`, `T/` for `timing
 | Table IV | arrivals: `data/main/*/fade_calibration.csv` (in the repository root); β: `main.<setting>.fade_calibration.beta` in `config/experiments.json`, also the call `fade_calibration` in `data/main/*/cells.csv` |
 | Table V | `S/critical_points.csv`, `S/placement_effects.csv`, `S/discount_rules.csv`; as printed: `numbers_in_text.csv` |
 | Table VI | `A/effective_seeds.csv`: `k_eff`, `k_eff_pred`, rows with `series` = `number` |
-| Table VII | `A/no_fit.csv`: `mudT`, `mudT_pred`. Upper part: rows with `dilute` = True of the series `number` and `distance`, for each `case` and `k` the largest `L`; lower part: series `conditions` |
-| Table VIII | `A/laws.csv`: `D` of the cases `match-<setting>-<rule>` |
-| Table IX | `C/E_contrasts.csv`: `beta`, `distance_OR`, `distance_rule`, and `value_a` of the rows `ratio_R` |
-| Table X | `T/cells.csv`: `lB`, `t_life50_steps`, `lam_per_step` (1/μ<sub>W</sub> is the mean of 1/`lam_per_step` over the four rules); `T/M_prediction_common.csv`: `t_amp_common_window_steps` |
-| Table XI | `S/nonincreasing_discounts.csv` |
+| Table VII | `P/effective_seeds.csv`: `k_eff`, `k_eff_pred`; `P/contrasts_t48.csv`: `d_H` (predicted), `d_F` and `d_F_se` (measured) of the rows with `reference` = U |
+| Table VIII | `A/no_fit.csv`: `mudT`, `mudT_pred`. Upper part: rows with `dilute` = True of the series `number` and `distance`, for each `case` and `k` the largest `L`; lower part: series `conditions` |
+| Table IX | `A/laws.csv`: `D` of the cases `match-<setting>-<rule>` |
+| Table X | `C/E_contrasts.csv`: `beta`, `distance_OR`, `distance_rule`, and `value_a` of the rows `ratio_R` |
+| Table XI | `T/cells.csv`: `lB`, `t_life50_steps`, `lam_per_step` (1/μ<sub>W</sub> is the mean of 1/`lam_per_step` over the four rules); `T/M_prediction_common.csv`: `t_amp_common_window_steps` |
+| Table XII | `S/nonincreasing_discounts.csv` |
 | Fig. S1 | `S/contrasts_checks.csv` |
 | Fig. S2 | (a) `T/series_rule_differences.csv.gz`, `T/M_difference_course.csv`; (b), (c) `T/cells.csv` (`lB` of the cells `W-*` and `M-*`), `T/W_differences.csv` |
 | Fig. S3 | `T/cells.csv` (`y` and `lB` of the cells `W-*`; horizontal lines: the cells `M-*` with the same rule throughout), `T/W_differences.csv` |
@@ -153,6 +158,7 @@ Paths are relative to `results/`; `S/` stands for `summaries/`, `T/` for `timing
 | the eight distances of Fig. 12(a), (b): rule contrasts | `S/contrasts_by_distance.csv` |
 | Secs. VI C and VI D: first-step transmission and placement discount | `S/first_step_transmission.csv`, `S/first_step_shares.csv` |
 | Appendix A: sampling error of the calibrated *f* and *h* | `A/calibration_error.csv` |
+| Sec. IV D and Appendix D: starts of equal perimeter | `P/starts.csv`, `P/contrasts.csv`, `P/contrasts_t48.csv`, `P/effective_seeds.csv`; see "Starts of equal perimeter" |
 | Appendix D: agreement of *b*(*t*) between lattice sizes; the two estimates of *D* | `A/area_law.csv`; `A/laws.csv` (`D`, `DS`) |
 | Appendix D: continuation of *S*<sub>1</sub>(*t*); averaging of *H*<sub>A</sub>; sampling size of the largest difference of two distributions; late form of *b*(*t*); extrapolation for XOR; choices behind the slope of *D* | `A/survival_tail.csv`; `A/average_in_exponent.csv`; `A/gap_sampling.csv`; `A/late_form.csv`; `A/area_law_limit.csv`; `A/slope_choices.csv` |
 | numbers quoted in the text | `numbers_in_text.csv`: the main text, the captions of Figs. 1–9, all entries of Table V, and a selection of the numbers of the appendices and the Supplemental Material (not every one). Each row names the files and columns and the calculation |
@@ -395,6 +401,45 @@ Columns of `effective_seeds` (the range of *u* is 5% to 95%):
 The tables are stored with six to ten significant digits; a recalculation agrees with them to that precision, not byte by byte.
 
 Unless noted here, columns ending in `_se` are standard errors from 2,000 resamples of the 100 batches of runs; for predictions they include the scatter between the sampled ancestor clusters. Other methods: `slope_se` in `distance_fits` and `slope_choices` (covariance of the fit, or propagated errors for local slopes), `predicted_se` in `early_identity` (paired values), `equal_times` (delta method for `ln_activity_ratio_se`, 10,000 resamples otherwise), `ratio_se` in `survival_tail` (inverse square root of the number of survivors), and `calibration_error` (see `calibration_error.py`).
+
+## Starts of equal perimeter
+
+`equal_perimeter/` compares, in the contact process at ε = 0.15 on a lattice with *L* = 640, connected starts of 256 sites that share their perimeter, their bounding rectangle and the numbers of active nearest neighbors of all active and all inactive sites (Sec. IV D, Appendix D, Table VII). They are combs with a base of 32 × 2 sites and four teeth of 2 × 24 sites; `U`, `C6`, `C4`, `V` and `W` have the gaps 8, 8, 8; 6, 6, 12; 4, 4, 16; 2, 2, 20 and 2, 20, 2 between the teeth, `Vp` is the mirror image of `V`, and `S` is a square of 16 × 16 sites. For two starts at the same time, Eq. (8) gives *g*(*F*<sub>A</sub>) − *g*(*F*<sub>U</sub>) = ln(*H*<sub>A</sub>/*H*<sub>U</sub>) with *g*(*F*) = ln(−ln *F*) and *F* the probability of extinction; the left-hand side is measured in 4,000,000 runs from each start, the right-hand side in 40,000,000 separate runs from single sites, of which up to 200,000 surviving dual sets are used at each of the times 4, 8, ..., 96.
+
+| Program | Content |
+|---|---|
+| `shapes.cpp` | contact process from a listed set of sites (mode `direct`), and from one site with the overlap numbers of listed starts (mode `dual`); the same events and random numbers as `ancestor_clusters/contact_process.cpp` |
+| `geometry.py` | the seven starts, with asserts of what they share |
+| `design.py`, `run.py` | seeds, sizes and arguments of the eight simulator calls; runs them |
+| `readers.py`, `analyze.py` | readers of the outputs; all result files |
+
+```
+bash equal_perimeter/run.sh test                             # tests, about 10 seconds; SLOW=1 adds statistical tests (about 2 minutes with 8 threads)
+OMP_NUM_THREADS=8 bash equal_perimeter/run.sh smoke          # the eight calls with 1/100 of the runs and other seeds, then the analysis; about 10 seconds
+OMP_NUM_THREADS=64 bash equal_perimeter/run.sh main          # the simulations, about one minute with 64 threads, then the analysis (a few minutes)
+```
+
+`run.sh` compiles the programs if they are missing. The outputs are written to `equal_perimeter/out/`, or to the folder named by `EQUAL_PERIMETER_OUTPUT_DIR`, and the tables to `out/<stage>/results/`. `data/equal_perimeter/cells.csv` lists the eight calls of the stage `main` with their arguments, the seed, and the SHA-256 of the output; the outputs themselves (226 MB) are not included. For a start the hash covers the counts but not the extinction times at the end of the file, which are floating-point numbers whose last digits can depend on the compiler. `run.py main` does not repeat a stored output with the listed hash and ends with exit code 1 if an output differs.
+
+The effective numbers of seeds use *b*(*t*) and *S*<sub>1</sub>(*t*) of the case `cp-0.15` of `ancestor_clusters/`, exactly as `ancestor_clusters/effective_seeds.py` forms them, and therefore the outputs of its calls `C1-0.15` and `C2-0.15-*`. The stage `main` runs these five calls first (`python ancestor_clusters/run.py main C1-0.15 C2-0.15-`, about 20 seconds with 64 threads). Without them, as in the stage `smoke` of a new copy, `effective_seeds`, `exponent_ratio` and `S1_check` are not written. μ is read from `results/ancestor_clusters/laws.csv`.
+
+`results/equal_perimeter/` holds:
+
+| File | Content |
+|---|---|
+| `starts` | the seven starts: `sites`, `perimeter` (pairs of an active and an inactive nearest neighbor), bounding rectangle, numbers of active sites with 2, 3, 4 and of inactive sites with 1, 2 active nearest neighbors, and the first three time derivatives of the mean number of active sites at *t* = 0 |
+| `overlap` | per start and time: *H*<sub>A</sub>(*t*) (`H`), the mean number of sites of a surviving dual set (`mean_K`), *S*<sub>1</sub>(*t*) of the dual sample (`S1`), the surviving runs (`active_runs`) and those used (`runs_used`) |
+| `prediction` | `d_H` = ln(*H*<sub>A</sub>/*H*<sub>ref</sub>) for eight pairs of a start and a reference; `d_H_se_delta`: its error from the second moments of the dual sets, taken as independent |
+| `contrasts`, `contrasts_t48` | the same pairs at every time, and at *t* = 48 alone: probabilities of extinction (`F_start`, `F_reference`), `d_F` = *g*(*F*<sub>A</sub>) − *g*(*F*<sub>ref</sub>), `d_H`, `D` = `d_F` − `d_H`, `rel` = e<sup>`D`</sup> − 1, `R` = `d_F`/`d_H` (given where `R_reported` is True: `d_H` at least five standard errors from zero), `d_S` = ln[(1 − *F*<sub>A</sub>)/(1 − *F*<sub>ref</sub>)] and `D_S` = `d_S` − `d_H`, which would vanish if the probability of survival were proportional to *H*<sub>A</sub>, `P` = *F*<sub>A</sub> − *F*<sub>ref</sub><sup>exp(`d_H`)</sup>, `ln_n` = logarithm of the ratio of the mean numbers of active sites and `I` = `ln_n` − `d_H`, which is zero by Eq. (18). `in_bands`: the times 24 to 72 |
+| `bands` | per set of pairs and quantity: the largest absolute value over the times 24 to 72 (`largest`, at `at`), and the 95% quantile `q95` of the largest deviation of the resamples from the values, simultaneous for the cells of the set |
+| `identity` | mean number of active sites of each start against *S*<sub>1</sub>(*t*) *H*<sub>A</sub>(*t*) of the dual sample, Eq. (18) |
+| `mean_times` | seed, mean, median and largest extinction time of each start |
+| `transfer` | μ(E[*T*<sub>U</sub>] − E[*T*<sub>A</sub>]) measured, and predicted from the measured distribution of `U` raised to the power *H*<sub>A</sub>/*H*<sub>U</sub>; `gain_of_maximum`, `largest_drop`, `part_after_96`, `finer_grid_minus_this`: sizes of the numerical steps of this prediction |
+| `effective_seeds` | median extinction time and effective number of seeds, Eq. (4), measured (`t_half`, `k_eff`) and predicted from exp[−*b*(*t*) *H*<sub>A</sub>(*t*)] (`t_half_pred`, `k_eff_pred`); `ln_ratio` = ln(`k_eff`/`k_eff_pred`). Both numbers use the same *S*<sub>1</sub>, so their errors are correlated |
+| `exponent_ratio` | `ln_ratio` = ln{−ln *F*<sub>A</sub>/[*b*(*t*) *H*<sub>A</sub>(*t*)]} at every time from the first at which *b*(*t*) is known (`b_known`); `b_continued`: *b*(*t*) taken as its late form |
+| `S1_check` | *S*<sub>1</sub>(*t*) of the dual sample against that of `ancestor_clusters/` (`S1_stored`, from *L* = 512 and interpolated in time) |
+
+Columns ending in `_se`, `_lo` and `_hi` are standard errors and pointwise 95% percentile intervals from 2,000 resamples of the 100 batches of runs; the dual sample and each start have their own batch weights. A column ending in `_valid` counts the resamples in which the quantity is defined, and an error is given only if it is defined in all of them.
 
 ## License and citation
 

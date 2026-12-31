@@ -4,11 +4,12 @@ check_results.py compares them with results/numbers_in_text.csv and, with --out,
 The list covers the main text (Secs. I-VIII, the captions of Figs. 1-9), all entries of Table V, and a selection of the numbers of the
 appendices and of the Supplemental Material ("Suppl."); it does not hold every number of these two. The values of the other tables and of
 the figures are in the files listed in README.md. The main comparison and the discounting rules are recomputed from data/; the numbers of the
-other simulations are read from results/timing_scope/, results/calibrated_equal/ and results/ancestor_clusters/.
+other simulations are read from results/timing_scope/, results/calibrated_equal/, results/ancestor_clusters/ and results/equal_perimeter/.
 
 Columns: number (short name), place (section, figure or table of the paper), statement, value (as printed; ranges as low-high), source
 (files and columns), calculation. Where the paper prints a rounder or a spelled-out form, the statement says so."""
 import functools
+import json
 
 import numpy as np
 import pandas as pd
@@ -224,6 +225,85 @@ def ancestor_entries():
     ]
 
 
+def equal_perimeter_entries():
+    """Numbers from results/equal_perimeter/ (Sec. IV D, Appendix D, Table VII) and two numbers that follow from D of the contact process."""
+    get = lambda name: table("equal_perimeter", f"{name}.csv")
+    EP, AC = "results/equal_perimeter/", "results/ancestor_clusters/"
+    starts, seeds, means = get("starts").set_index("start"), get("effective_seeds").set_index("start"), get("mean_times").set_index("start")
+    at, contrasts, overlap = get("contrasts_t48").set_index(["start", "reference"]), get("contrasts"), get("overlap")
+    calls = pd.read_csv(RESULTS.parent / "data" / "equal_perimeter" / "cells.csv").set_index("cell").arguments.map(json.loads)
+    laws = table("ancestor_clusters", "laws.csv").set_index("case").loc["cp-0.15"]
+    clusters = table("ancestor_clusters", "effective_seeds.csv")
+    clusters = clusters[(clusters.series == "number") & (clusters.case == "cp-0.15")].set_index("k").loc[1024]
+    combs = ["C6", "C4", "V", "W"]
+    need(list(starts.index[:5]) == ["U", "C6", "C4", "V", "W"] and (starts.loc[["U", *combs]].nunique() == 1)[["sites", "perimeter", "box_width", "box_height", "active_2", "active_3", "active_4", "inactive_1", "inactive_2"]].all(),
+         "the combs do not share their numbers")
+    u = starts.loc["U"]
+    t48 = int(at.t.iloc[0])
+    side = contrasts[(contrasts.reference == "U") & contrasts.start.isin(combs)]
+    window = side[(side.t >= 32) & (side.t <= 68)]
+    share = contrasts[(contrasts.start == "V") & (contrasts.reference == "U")].set_index("t").F_reference
+    v, wv, mirror, square = at.loc[("V", "U")], at.loc[("W", "V")], at.loc[("Vp", "V")], at.loc[("S", "U")]
+    excess = 100 * (seeds.k_eff_pred / seeds.k_eff - 1)
+    brackets = lambda r: f"{r.d_F:.4f}({1e4 * r.d_F_se:.0f})"
+    es, c48, cs, st = EP + "effective_seeds.csv: ", EP + "contrasts_t48.csv: ", EP + "contrasts.csv: ", EP + "starts.csv: "
+    even, crowded = "comb with the gaps 8, 8, 8 (U)", "comb with the gaps 2, 2, 20 (V)"
+    out = [
+        ("comb_sites", "IV D, App. D, Table VII", "sites of every start", str(int(u.sites)), st + "sites", "value"),
+        ("comb_k_eff_even", "IV D", f"effective number of seeds at the median extinction time, {even}", f"{seeds.k_eff['U']:.0f}", es + "k_eff", "ln(1/2)/ln[1 - S1(t)] at the median t of the extinction time"),
+        ("comb_k_eff_uneven", "IV D", f"the same, {crowded}", f"{seeds.k_eff['V']:.0f}", es + "k_eff", "value"),
+        ("comb_k_eff_even_predicted", "IV D", f"predicted effective number, {even}", f"{seeds.k_eff_pred['U']:.0f}", es + "k_eff_pred", "from exp[-b(t) H_A(t)]"),
+        ("comb_k_eff_uneven_predicted", "IV D", f"the same, {crowded}", f"{seeds.k_eff_pred['V']:.0f}", es + "k_eff_pred", "value"),
+        ("comb_time", "IV D, App. D, Table VII", "time of the comparison, in mean recovery times", str(t48), c48 + "t", "value"),
+        ("comb_time_mu", "IV D", "this time in units of 1/mu", f"{laws.mu * t48:.1f}", AC + "laws.csv: mu, case cp-0.15", "mu t"),
+        ("comb_extinct_share", "IV D", "runs of U and of V that have ended at this time, % (text: about 60%)", span([100 * v.F_reference, 100 * v.F_start]), c48 + "F_reference, F_start; V against U", "100 F"),
+        ("comb_predicted_side", "IV D", "ln(H_V/H_U) at this time", f"{v.d_H:.4f}", c48 + "d_H; V against U", "value"),
+        ("comb_measured_side", "IV D", "ln[ln F_V/ln F_U] at this time", f"{v.d_F:.4f}", c48 + "d_F; V against U", "value"),
+        ("comb_measured_side_error", "IV D", "its standard error", f"{v.d_F_se:.4f}", c48 + "d_F_se; V against U", "value"),
+        ("comb_perimeter", "App. D", "perimeter of a comb, edges between an active and an inactive site", str(int(u.perimeter)), st + "perimeter", "value, the same for the five combs"),
+        ("comb_box", "App. D", "bounding rectangle of a comb (printed with a multiplication sign)", f"{int(u.box_width)} x {int(u.box_height)}", st + "box_width, box_height", "value"),
+        ("comb_active_neighbors", "App. D", "sites of a comb with two, three and four active nearest neighbors", f"{int(u.active_2)}, {int(u.active_3)}, {int(u.active_4)}", st + "active_2, active_3, active_4", "value"),
+        ("comb_inactive_neighbors", "App. D", "inactive sites with one and two active nearest neighbors", f"{int(u.inactive_1)}, {int(u.inactive_2)}", st + "inactive_1, inactive_2", "value"),
+        ("comb_runs", "App. D", "contagions from each start (printed as a power of ten)", big(int(means.runs.min())), EP + "mean_times.csv: runs", "value, the same for all starts"),
+        ("comb_lattice", "App. D, Table VII", "lattice size", str(calls["dual"]["L"]), "data/equal_perimeter/cells.csv: arguments", "L"),
+        ("comb_dual_runs", "App. D", "runs from single sites behind H_A (printed as a power of ten)", big(calls["dual"]["runs"]), "data/equal_perimeter/cells.csv: arguments of the call dual", "runs"),
+        ("comb_dual_sets", "App. D", "largest number of surviving dual sets used at one time (printed as a power of ten)", big(int(overlap.runs_used.max())), EP + "overlap.csv: runs_used", "maximum"),
+        ("comb_dual_times", "App. D", "first and last time at which H_A is sampled", f"{overlap.t.min()}-{overlap.t.max()}", EP + "overlap.csv: t", "range; every fourth time"),
+        ("comb_sides_standard_errors", "App. D", "largest difference between the two sides at this time for the four combs of Table VII, in standard errors",
+         f"{(at.D / at.D_se).abs()[[(a, 'U') for a in combs]].max():.1f}", c48 + "D, D_se; C6, C4, V, W against U", "max |D|/D_se"),
+        ("comb_square_difference", "App. D", "difference between the two sides at this time for the square", f"{square.D:.3f}", c48 + "D; S against U", "value"),
+        ("comb_position_difference", "App. D", "g(F_W) - g(F_V), the combs with the gaps 2, 20, 2 and 2, 2, 20", f"{wv.d_F:.4f}", c48 + "d_F; W against V", "value"),
+        ("comb_position_difference_error", "App. D", "its standard error", f"{wv.d_F_se:.4f}", c48 + "d_F_se; W against V", "value"),
+        ("comb_position_difference_predicted", "App. D", "ln(H_W/H_V)", f"{wv.d_H:.4f}", c48 + "d_H; W against V", "value"),
+        ("comb_window_times", "App. D", "times of the next statement", f"{window.t.min()}-{window.t.max()}", cs + "t", "range"),
+        ("comb_window_shares", "App. D", "runs from U that have ended at these two times, %", f"{100 * share[32]:.0f}-{100 * share[68]:.0f}", cs + "F_reference; reference U", "100 F"),
+        ("comb_window_difference", "App. D", "largest difference between the two sides for the four combs at these times, four digits (text: at most 0.006)", f"{window.D.abs().max():.4f}", cs + "D; C6, C4, V, W against U", "max |D| over ten times"),
+        ("comb_early_difference", "App. D", "the same at t = 24", f"{side[side.t == 24].D.abs().max():.3f}", cs + "D; C6, C4, V, W against U", "max |D|"),
+        ("comb_early_share", "App. D", "runs from U that have ended at t = 24, %", f"{100 * share[24]:.0f}", cs + "F_reference; reference U", "100 F"),
+        ("comb_survival_form", "App. D", "ln[(1 - F_V)/(1 - F_U)] at t = 48, which would equal ln(H_V/H_U) if the probability of survival were proportional to H_A", f"{v.d_S:.3f}", c48 + "d_S; V against U", "value"),
+        ("comb_mirror", "App. D", "g(F) of the mirror image of V minus g(F_V) at t = 48", f"{mirror.d_F:.3f}", c48 + "d_F; Vp against V", "value"),
+        ("comb_mirror_error", "App. D", "its standard error", f"{mirror.d_F_se:.3f}", c48 + "d_F_se; Vp against V", "value"),
+        ("comb_k_eff_excess", "App. D", "excess of the predicted over the measured effective number, the six combs, %", span(excess.drop("S")), es + "k_eff, k_eff_pred", "100 (k_eff_pred/k_eff - 1), range"),
+        ("comb_k_eff_excess_square", "App. D", "the same for the square", f"{excess['S']:.0f}", es + "k_eff, k_eff_pred", "value"),
+        ("comb_resamples", "App. D", "resamples behind the standard errors", str(int(at.d_F_valid.max())), c48 + "d_F_valid", "number of resamples in which the quantity is defined, here all"),
+        ("comb_batches", "App. D", "batches of runs that are resampled", str(calls["dual"]["batches"]), "data/equal_perimeter/cells.csv: arguments", "batches, the same in all calls"),
+        ("comb_predicted_side_error", "Table VII caption", "largest standard error of a predicted side at t = 48 (text: at most 0.0005; 0.0002 for the combs)", f"{at.d_H_se[[(a, 'U') for a in [*combs, 'S']]].max():.4f}", c48 + "d_H_se", "maximum over the five rows"),
+        ("comb_table_U_k_eff", "Table VII", f"effective number of seeds, measured/predicted, {starts.description['U']}", f"{seeds.k_eff['U']:.1f}/{seeds.k_eff_pred['U']:.1f}", es + "k_eff, k_eff_pred", "values"),
+    ]
+    for a in [*combs, "S"]:
+        r, name = at.loc[(a, "U")], starts.description[a]
+        out += [(f"comb_table_{a}_k_eff", "Table VII", f"effective number of seeds, measured/predicted, {name}", f"{seeds.k_eff[a]:.1f}/{seeds.k_eff_pred[a]:.1f}", es + "k_eff, k_eff_pred", "values"),
+                (f"comb_table_{a}_predicted", "Table VII", f"ln(H_A/H_U) at t = 48, {name}", f"{r.d_H:.4f}", c48 + f"d_H; {a} against U", "value"),
+                (f"comb_table_{a}_measured", "Table VII", f"g(F_A) - g(F_U) at t = 48, {name} (standard error of the last digits)", brackets(r), c48 + f"d_F, d_F_se; {a} against U", "value and standard error")]
+    out += [
+        ("limit_1024_contact", "IV A", "limit k exp(-D) for 1024 seeds, contact process (text: about 126)", f"{1024 * np.exp(-laws.D):.0f}", AC + "laws.csv: D, case cp-0.15", "1024 exp(-D)"),
+        ("k_eff_1024_contact", "IV A, Table VI", "effective number of 1024 clustered seeds at the median extinction time, contact process", f"{clusters.k_eff:.0f}", AC + "effective_seeds.csv: k_eff", "value"),
+        ("k_eff_1024_contact_predicted", "IV A, Table VI", "the same, predicted", f"{clusters.k_eff_pred:.0f}", AC + "effective_seeds.csv: k_eff_pred", "value"),
+        ("gumbel_shift_contact", "VII", "limiting shift between the two distributions in standard deviations of the Gumbel law, contact process", f"{np.sqrt(6) * laws.D / np.pi:.1f}", AC + "laws.csv: D, case cp-0.15", "sqrt(6) D/pi"),
+    ]
+    return out
+
+
 def entries():
     y = {(s, L, r): M.matched(s, r, L)["y"] for s, L in PLACES for r in MAIN_RULES}
     grid = {(s, L, r): M.grid(s, r, L) for s, L in PLACES for r in MAIN_RULES}
@@ -366,6 +446,7 @@ def entries():
          f"{min(X.nonincreasing_range(s, L)[0] - X.discounts(s, 'XOR', L)['delta'] for s, L in PLACES):.2f}", T + "nonincreasing_discounts.csv: lowest_delta, delta_XOR", "minimum of lowest_delta - delta_XOR over six conditions"),
     ]
     out += ancestor_entries()
+    out += equal_perimeter_entries()
     for r in MAIN_RULES:
         for s in SETTINGS:
             v = E.critical_points(s)[r]

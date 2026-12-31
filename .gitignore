@@ -12,5 +12,7 @@ __pycache__/
 /ancestor_clusters/contact_process
 /ancestor_clusters/overlap
 /ancestor_clusters/contact_snapshot
+/equal_perimeter/out/
+/equal_perimeter/shapes
 /timing_scope/graphs/
 .venv/

@@ -1,0 +1,9 @@
+cell,arguments,sha256
+dual,"{""mode"": ""dual"", ""L"": 640, ""lambda"": ""1.40145450"", ""runs"": 40000000, ""batches"": 100, ""seed"": 11001, ""dt"": 4, ""nt"": 24, ""select"": 2000, ""starts"": ""U,C6,C4,V,W,S,Vp""}",c54dfcf261ec96fcf043e7286be12503d3ccaece47d82b6ab2db45b5aa2501e8
+direct_U,"{""mode"": ""direct"", ""L"": 640, ""lambda"": ""1.40145450"", ""runs"": 4000000, ""batches"": 100, ""seed"": 11101, ""dt"": 2, ""cap"": 100000, ""coords"": ""U""}",151276ac7dece6c0f04e2f672eabef88c9602d8556b202151de576f9b3846c27
+direct_C6,"{""mode"": ""direct"", ""L"": 640, ""lambda"": ""1.40145450"", ""runs"": 4000000, ""batches"": 100, ""seed"": 11102, ""dt"": 2, ""cap"": 100000, ""coords"": ""C6""}",8d0e4cf70ca421da3f566c0ff2455cf12d01d611213e30ae163e5b17c725f51f
+direct_C4,"{""mode"": ""direct"", ""L"": 640, ""lambda"": ""1.40145450"", ""runs"": 4000000, ""batches"": 100, ""seed"": 11103, ""dt"": 2, ""cap"": 100000, ""coords"": ""C4""}",3f1ff517e4e8cdceff1de9a6f37bbc5e0842d20ce32ac09da565548145444089
+direct_V,"{""mode"": ""direct"", ""L"": 640, ""lambda"": ""1.40145450"", ""runs"": 4000000, ""batches"": 100, ""seed"": 11104, ""dt"": 2, ""cap"": 100000, ""coords"": ""V""}",2d3c039042b62fd4c36a35de2663ff4386f7e85c82d6b2ec260caaadae46d626
+direct_W,"{""mode"": ""direct"", ""L"": 640, ""lambda"": ""1.40145450"", ""runs"": 4000000, ""batches"": 100, ""seed"": 11105, ""dt"": 2, ""cap"": 100000, ""coords"": ""W""}",4041b205d695f81c35195aa400542d5d1198ec27b12cd484da6a254fe70ca533
+direct_S,"{""mode"": ""direct"", ""L"": 640, ""lambda"": ""1.40145450"", ""runs"": 4000000, ""batches"": 100, ""seed"": 11106, ""dt"": 2, ""cap"": 100000, ""coords"": ""S""}",bb521b9483493e5b4647729db518b2675f7eb09c0c8b3b010d3bc3420db2acb7
+direct_Vp,"{""mode"": ""direct"", ""L"": 640, ""lambda"": ""1.40145450"", ""runs"": 4000000, ""batches"": 100, ""seed"": 11107, ""dt"": 2, ""cap"": 100000, ""coords"": ""Vp""}",45d39d63a16242546ccdb57d5acdba74f6b60b2c9d9b9227d0399bac67323c68

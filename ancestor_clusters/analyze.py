@@ -173,7 +173,7 @@ def distances():
 
 
 def no_fit():
-    """Predictions from b(t) and the full geometric factor of the sampled ancestor clusters, without a fitted constant (Table VII, Fig. 4)."""
+    """Predictions from b(t) and the full geometric factor of the sampled ancestor clusters, without a fitted constant (Table VIII, Fig. 4)."""
     rows, geometry = [], Geometry()
 
     def add(series, name, L, k, M, clustered, random, dilute):

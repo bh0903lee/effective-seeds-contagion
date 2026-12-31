@@ -134,6 +134,64 @@ accuracy,App. D,"largest deviation of the predicted mu Delta T for k >= 256, div
 accuracy_both_starts,App. D,the same if the random start is predicted as well (text: 0.10),0.10,results/ancestor_clusters/no_fit.csv: diff_both,maximum over 46 cases
 contrast_error,App. D,"root-mean-square error of the contrasts with XOR, percentage points",0.5,"results/ancestor_clusters/rules_no_cluster.csv: contrast, contrast_pred",18 contrasts
 contrast_error_common_time,App. D,the same with a common E[T_R] in each setting,0.7,results/ancestor_clusters/rules_no_cluster.csv: contrast_common_tau,18 contrasts
+comb_sites,"IV D, App. D, Table VII",sites of every start,256,results/equal_perimeter/starts.csv: sites,value
+comb_k_eff_even,IV D,"effective number of seeds at the median extinction time, comb with the gaps 8, 8, 8 (U)",92,results/equal_perimeter/effective_seeds.csv: k_eff,ln(1/2)/ln[1 - S1(t)] at the median t of the extinction time
+comb_k_eff_uneven,IV D,"the same, comb with the gaps 2, 2, 20 (V)",84,results/equal_perimeter/effective_seeds.csv: k_eff,value
+comb_k_eff_even_predicted,IV D,"predicted effective number, comb with the gaps 8, 8, 8 (U)",96,results/equal_perimeter/effective_seeds.csv: k_eff_pred,from exp[-b(t) H_A(t)]
+comb_k_eff_uneven_predicted,IV D,"the same, comb with the gaps 2, 2, 20 (V)",86,results/equal_perimeter/effective_seeds.csv: k_eff_pred,value
+comb_time,"IV D, App. D, Table VII","time of the comparison, in mean recovery times",48,results/equal_perimeter/contrasts_t48.csv: t,value
+comb_time_mu,IV D,this time in units of 1/mu,3.5,"results/ancestor_clusters/laws.csv: mu, case cp-0.15",mu t
+comb_extinct_share,IV D,"runs of U and of V that have ended at this time, % (text: about 60%)",59-62,"results/equal_perimeter/contrasts_t48.csv: F_reference, F_start; V against U",100 F
+comb_predicted_side,IV D,ln(H_V/H_U) at this time,-0.0970,results/equal_perimeter/contrasts_t48.csv: d_H; V against U,value
+comb_measured_side,IV D,ln[ln F_V/ln F_U] at this time,-0.0969,results/equal_perimeter/contrasts_t48.csv: d_F; V against U,value
+comb_measured_side_error,IV D,its standard error,0.0011,results/equal_perimeter/contrasts_t48.csv: d_F_se; V against U,value
+comb_perimeter,App. D,"perimeter of a comb, edges between an active and an inactive site",260,results/equal_perimeter/starts.csv: perimeter,"value, the same for the five combs"
+comb_box,App. D,bounding rectangle of a comb (printed with a multiplication sign),32 x 26,"results/equal_perimeter/starts.csv: box_width, box_height",value
+comb_active_neighbors,App. D,"sites of a comb with two, three and four active nearest neighbors","10, 240, 6","results/equal_perimeter/starts.csv: active_2, active_3, active_4",value
+comb_inactive_neighbors,App. D,inactive sites with one and two active nearest neighbors,"248, 6","results/equal_perimeter/starts.csv: inactive_1, inactive_2",value
+comb_runs,App. D,contagions from each start (printed as a power of ten),"4,000,000",results/equal_perimeter/mean_times.csv: runs,"value, the same for all starts"
+comb_lattice,"App. D, Table VII",lattice size,640,data/equal_perimeter/cells.csv: arguments,L
+comb_dual_runs,App. D,runs from single sites behind H_A (printed as a power of ten),"40,000,000",data/equal_perimeter/cells.csv: arguments of the call dual,runs
+comb_dual_sets,App. D,largest number of surviving dual sets used at one time (printed as a power of ten),"200,000",results/equal_perimeter/overlap.csv: runs_used,maximum
+comb_dual_times,App. D,first and last time at which H_A is sampled,4-96,results/equal_perimeter/overlap.csv: t,range; every fourth time
+comb_sides_standard_errors,App. D,"largest difference between the two sides at this time for the four combs of Table VII, in standard errors",1.3,"results/equal_perimeter/contrasts_t48.csv: D, D_se; C6, C4, V, W against U",max |D|/D_se
+comb_square_difference,App. D,difference between the two sides at this time for the square,0.006,results/equal_perimeter/contrasts_t48.csv: D; S against U,value
+comb_position_difference,App. D,"g(F_W) - g(F_V), the combs with the gaps 2, 20, 2 and 2, 2, 20",0.0077,results/equal_perimeter/contrasts_t48.csv: d_F; W against V,value
+comb_position_difference_error,App. D,its standard error,0.0011,results/equal_perimeter/contrasts_t48.csv: d_F_se; W against V,value
+comb_position_difference_predicted,App. D,ln(H_W/H_V),0.0064,results/equal_perimeter/contrasts_t48.csv: d_H; W against V,value
+comb_window_times,App. D,times of the next statement,32-68,results/equal_perimeter/contrasts.csv: t,range
+comb_window_shares,App. D,"runs from U that have ended at these two times, %",16-89,results/equal_perimeter/contrasts.csv: F_reference; reference U,100 F
+comb_window_difference,App. D,"largest difference between the two sides for the four combs at these times, four digits (text: at most 0.006)",0.0060,"results/equal_perimeter/contrasts.csv: D; C6, C4, V, W against U",max |D| over ten times
+comb_early_difference,App. D,the same at t = 24,0.011,"results/equal_perimeter/contrasts.csv: D; C6, C4, V, W against U",max |D|
+comb_early_share,App. D,"runs from U that have ended at t = 24, %",3,results/equal_perimeter/contrasts.csv: F_reference; reference U,100 F
+comb_survival_form,App. D,"ln[(1 - F_V)/(1 - F_U)] at t = 48, which would equal ln(H_V/H_U) if the probability of survival were proportional to H_A",-0.075,results/equal_perimeter/contrasts_t48.csv: d_S; V against U,value
+comb_mirror,App. D,g(F) of the mirror image of V minus g(F_V) at t = 48,0.002,results/equal_perimeter/contrasts_t48.csv: d_F; Vp against V,value
+comb_mirror_error,App. D,its standard error,0.001,results/equal_perimeter/contrasts_t48.csv: d_F_se; Vp against V,value
+comb_k_eff_excess,App. D,"excess of the predicted over the measured effective number, the six combs, %",3-4,"results/equal_perimeter/effective_seeds.csv: k_eff, k_eff_pred","100 (k_eff_pred/k_eff - 1), range"
+comb_k_eff_excess_square,App. D,the same for the square,5,"results/equal_perimeter/effective_seeds.csv: k_eff, k_eff_pred",value
+comb_resamples,App. D,resamples behind the standard errors,2000,results/equal_perimeter/contrasts_t48.csv: d_F_valid,"number of resamples in which the quantity is defined, here all"
+comb_batches,App. D,batches of runs that are resampled,100,data/equal_perimeter/cells.csv: arguments,"batches, the same in all calls"
+comb_predicted_side_error,Table VII caption,largest standard error of a predicted side at t = 48 (text: at most 0.0005; 0.0002 for the combs),0.0004,results/equal_perimeter/contrasts_t48.csv: d_H_se,maximum over the five rows
+comb_table_U_k_eff,Table VII,"effective number of seeds, measured/predicted, comb, gaps 8, 8, 8",92.1/95.6,"results/equal_perimeter/effective_seeds.csv: k_eff, k_eff_pred",values
+comb_table_C6_k_eff,Table VII,"effective number of seeds, measured/predicted, comb, gaps 6, 6, 12",91.2/94.3,"results/equal_perimeter/effective_seeds.csv: k_eff, k_eff_pred",values
+comb_table_C6_predicted,Table VII,"ln(H_A/H_U) at t = 48, comb, gaps 6, 6, 12",-0.0096,results/equal_perimeter/contrasts_t48.csv: d_H; C6 against U,value
+comb_table_C6_measured,Table VII,"g(F_A) - g(F_U) at t = 48, comb, gaps 6, 6, 12 (standard error of the last digits)",-0.0084(12),"results/equal_perimeter/contrasts_t48.csv: d_F, d_F_se; C6 against U",value and standard error
+comb_table_C4_k_eff,Table VII,"effective number of seeds, measured/predicted, comb, gaps 4, 4, 16",88.6/91.0,"results/equal_perimeter/effective_seeds.csv: k_eff, k_eff_pred",values
+comb_table_C4_predicted,Table VII,"ln(H_A/H_U) at t = 48, comb, gaps 4, 4, 16",-0.0386,results/equal_perimeter/contrasts_t48.csv: d_H; C4 against U,value
+comb_table_C4_measured,Table VII,"g(F_A) - g(F_U) at t = 48, comb, gaps 4, 4, 16 (standard error of the last digits)",-0.0396(10),"results/equal_perimeter/contrasts_t48.csv: d_F, d_F_se; C4 against U",value and standard error
+comb_table_V_k_eff,Table VII,"effective number of seeds, measured/predicted, comb, gaps 2, 2, 20",83.8/86.1,"results/equal_perimeter/effective_seeds.csv: k_eff, k_eff_pred",values
+comb_table_V_predicted,Table VII,"ln(H_A/H_U) at t = 48, comb, gaps 2, 2, 20",-0.0970,results/equal_perimeter/contrasts_t48.csv: d_H; V against U,value
+comb_table_V_measured,Table VII,"g(F_A) - g(F_U) at t = 48, comb, gaps 2, 2, 20 (standard error of the last digits)",-0.0969(11),"results/equal_perimeter/contrasts_t48.csv: d_F, d_F_se; V against U",value and standard error
+comb_table_W_k_eff,Table VII,"effective number of seeds, measured/predicted, comb, gaps 2, 20, 2",84.5/86.6,"results/equal_perimeter/effective_seeds.csv: k_eff, k_eff_pred",values
+comb_table_W_predicted,Table VII,"ln(H_A/H_U) at t = 48, comb, gaps 2, 20, 2",-0.0906,results/equal_perimeter/contrasts_t48.csv: d_H; W against U,value
+comb_table_W_measured,Table VII,"g(F_A) - g(F_U) at t = 48, comb, gaps 2, 20, 2 (standard error of the last digits)",-0.0892(10),"results/equal_perimeter/contrasts_t48.csv: d_F, d_F_se; W against U",value and standard error
+comb_table_S_k_eff,Table VII,"effective number of seeds, measured/predicted, square, 16 x 16",53.5/55.9,"results/equal_perimeter/effective_seeds.csv: k_eff, k_eff_pred",values
+comb_table_S_predicted,Table VII,"ln(H_A/H_U) at t = 48, square, 16 x 16",-0.5800,results/equal_perimeter/contrasts_t48.csv: d_H; S against U,value
+comb_table_S_measured,Table VII,"g(F_A) - g(F_U) at t = 48, square, 16 x 16 (standard error of the last digits)",-0.5743(13),"results/equal_perimeter/contrasts_t48.csv: d_F, d_F_se; S against U",value and standard error
+limit_1024_contact,IV A,"limit k exp(-D) for 1024 seeds, contact process (text: about 126)",126,"results/ancestor_clusters/laws.csv: D, case cp-0.15",1024 exp(-D)
+k_eff_1024_contact,"IV A, Table VI","effective number of 1024 clustered seeds at the median extinction time, contact process",169,results/ancestor_clusters/effective_seeds.csv: k_eff,value
+k_eff_1024_contact_predicted,"IV A, Table VI","the same, predicted",171,results/ancestor_clusters/effective_seeds.csv: k_eff_pred,value
+gumbel_shift_contact,VII,"limiting shift between the two distributions in standard deviations of the Gumbel law, contact process",1.6,"results/ancestor_clusters/laws.csv: D, case cp-0.15",sqrt(6) D/pi
 critical_point_OR_base,Table V,"estimated critical point of OR, base (statistical error of the last digit)",0.050040(5),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
 critical_point_OR_long,Table V,"estimated critical point of OR, long (statistical error of the last digit)",0.014141(1),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
 critical_point_OR_slow,Table V,"estimated critical point of OR, slow (statistical error of the last digit)",0.018816(3),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error

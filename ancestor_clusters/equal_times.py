@@ -8,7 +8,7 @@ beyond the times at which it was fitted (Appendix D). Both tables are always wri
 and those of the cases cp-0.15 and fixed-base-OR (C1, C2, P1, P2; for survival_tail) are all needed.
 
 data/ancestor_clusters/equal_times.csv lists the times: for each model and number of sites k, the recorded times closest to the 10%, 25%, 50%,
-75% and 90% quantiles of the extinction time in the clustered runs behind Table VII, and L_b, the largest lattice (20, 40, 80 or 160) for which
+75% and 90% quantiles of the extinction time in the clustered runs behind Table VIII, and L_b, the largest lattice (20, 40, 80 or 160) for which
 P(T_full <= t) lay between 5e-4 and 0.98 in groups C2 and P2 (empty if there is none).
 
 At each time t the clustered runs (T3) give the fraction extinct P(T_C <= t) and the mean number n_C of active sites; single sites (T1) S1;
