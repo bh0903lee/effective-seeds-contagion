@@ -1,0 +1,3 @@
+start,rule,setting,epsilon,beta,L,initially_active,seed,pair,stream,extinction_time,pairs,mean_extinction_time
+C,OR,base,0.15,0.04253408592,64,40,640064,498,996,46,4000,45.0835
+R,OR,base,0.15,0.04253408592,64,40,640064,498,997,78,4000,77.2015

@@ -1,0 +1,16 @@
+check,case,value,unit
+dual: survival = density of the fully active start,fixed-base-OR,2.8080012,largest |z|
+dual: mean number = one-site mean number,fixed-base-OR,2.8490394,largest |z|
+dual: survival = density of the fully active start,match-base-OR,2.5181398,largest |z|
+dual: mean number = one-site mean number,match-base-OR,2.4034142,largest |z|
+dual: survival = density of the fully active start,match-base-LOSS,1.8175769,largest |z|
+dual: mean number = one-site mean number,match-base-LOSS,1.950705,largest |z|
+dual: survival = density of the fully active start,match-long-OR,2.6624381,largest |z|
+dual: mean number = one-site mean number,match-long-OR,2.1812515,largest |z|
+dual: survival = density of the fully active start,match-long-LOSS,4.0262271,largest |z|
+dual: mean number = one-site mean number,match-long-LOSS,2.9404876,largest |z|
+dual: survival = density of the fully active start,match-slow-OR,1.9342595,largest |z|
+dual: mean number = one-site mean number,match-slow-OR,1.8903114,largest |z|
+dual: survival = density of the fully active start,match-slow-LOSS,3.6932117,largest |z|
+dual: mean number = one-site mean number,match-slow-LOSS,3.3936379,largest |z|
+contact process: survival = density of the fully active start,cp-0.15,1.6839018,largest |z|

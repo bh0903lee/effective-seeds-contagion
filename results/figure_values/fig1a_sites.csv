@@ -1,0 +1,2192 @@
+sites,row,column,alive
+alive,85,57,1
+alive,76,176,1
+alive,75,182,1
+alive,178,70,1
+alive,66,133,1
+alive,89,14,1
+alive,84,56,1
+alive,173,135,1
+alive,178,72,1
+alive,175,133,1
+alive,103,151,1
+alive,161,135,1
+alive,56,36,1
+alive,71,185,1
+alive,174,74,1
+alive,52,37,1
+alive,156,137,1
+alive,194,172,1
+alive,74,180,1
+alive,87,16,1
+alive,193,170,1
+alive,67,185,1
+alive,72,183,1
+alive,192,171,1
+alive,99,73,1
+alive,192,64,1
+alive,73,181,1
+alive,74,182,1
+alive,75,183,1
+alive,193,68,1
+alive,176,134,1
+alive,175,132,1
+alive,73,180,1
+alive,75,180,1
+alive,109,147,1
+alive,104,145,1
+alive,74,183,1
+alive,68,180,1
+alive,73,186,1
+alive,70,185,1
+alive,193,64,1
+alive,191,68,1
+alive,53,38,1
+alive,110,147,1
+alive,191,64,1
+alive,77,181,1
+alive,72,182,1
+alive,81,59,1
+alive,96,11,1
+alive,156,133,1
+alive,88,16,1
+alive,68,185,1
+alive,103,152,1
+alive,178,133,1
+alive,190,66,1
+alive,196,171,1
+alive,70,136,1
+alive,96,12,1
+alive,70,184,1
+alive,90,16,1
+alive,70,183,1
+alive,87,15,1
+alive,67,184,1
+alive,178,134,1
+alive,66,134,1
+alive,69,187,1
+alive,88,14,1
+alive,104,150,1
+alive,84,57,1
+alive,157,133,1
+alive,176,135,1
+alive,192,63,1
+alive,157,135,1
+alive,79,60,1
+alive,105,149,1
+alive,155,137,1
+alive,99,72,1
+alive,89,15,1
+alive,106,151,1
+alive,90,17,1
+alive,109,148,1
+alive,76,180,1
+alive,67,181,1
+alive,159,136,1
+alive,157,136,1
+alive,81,60,1
+alive,179,70,1
+alive,154,138,1
+alive,174,134,1
+alive,174,136,1
+alive,156,138,1
+alive,56,37,1
+alive,196,172,1
+alive,76,178,1
+alive,105,144,1
+alive,72,181,1
+alive,75,178,1
+alive,192,68,1
+alive,104,149,1
+alive,175,131,1
+alive,83,58,1
+alive,69,180,1
+alive,69,135,1
+alive,72,186,1
+alive,57,39,1
+alive,69,136,1
+alive,68,181,1
+alive,98,72,1
+alive,194,64,1
+alive,91,15,1
+alive,88,17,1
+alive,84,58,1
+alive,84,167,1
+alive,68,135,1
+alive,191,67,1
+alive,68,183,1
+alive,175,134,1
+alive,104,151,1
+alive,198,172,1
+alive,198,171,1
+alive,75,181,1
+alive,90,15,1
+alive,89,16,1
+alive,160,135,1
+alive,68,136,1
+alive,161,137,1
+alive,76,181,1
+alive,108,153,1
+alive,178,71,1
+alive,159,133,1
+alive,102,151,1
+alive,177,134,1
+alive,174,133,1
+alive,160,133,1
+alive,193,172,1
+alive,73,182,1
+alive,159,135,1
+alive,158,135,1
+alive,88,167,1
+alive,105,145,1
+alive,193,171,1
+alive,88,169,1
+alive,69,185,1
+random start,87,82,0
+random start,21,126,0
+random start,191,18,0
+random start,166,91,0
+random start,64,136,0
+random start,37,27,0
+random start,175,170,0
+random start,19,148,0
+random start,153,61,0
+random start,197,16,0
+random start,113,93,0
+random start,163,175,0
+random start,176,89,0
+random start,60,34,0
+random start,191,48,0
+random start,195,151,0
+random start,56,25,0
+random start,57,175,0
+random start,8,177,0
+random start,4,44,0
+random start,93,2,0
+random start,29,196,0
+random start,48,76,0
+random start,31,180,0
+random start,155,93,0
+random start,115,66,0
+random start,132,163,0
+random start,135,87,0
+random start,101,38,0
+random start,190,43,0
+random start,47,63,0
+random start,40,127,0
+random start,179,88,0
+random start,178,52,0
+random start,42,104,0
+random start,15,105,0
+random start,186,162,0
+random start,32,50,0
+random start,142,1,0
+random start,39,84,0
+random start,123,126,0
+random start,101,12,0
+random start,168,172,0
+random start,197,150,0
+random start,11,28,0
+random start,109,62,0
+random start,1,5,0
+random start,92,92,0
+random start,2,73,0
+random start,4,140,0
+random start,162,42,0
+random start,89,16,1
+random start,63,157,0
+random start,135,15,0
+random start,64,188,0
+random start,73,114,0
+random start,112,44,0
+random start,112,29,0
+random start,63,64,0
+random start,100,98,0
+random start,60,45,0
+random start,171,82,0
+random start,43,96,0
+random start,97,6,0
+random start,55,145,0
+random start,79,19,0
+random start,19,6,0
+random start,93,0,0
+random start,104,101,0
+random start,64,84,0
+random start,74,154,0
+random start,84,0,0
+random start,157,78,0
+random start,81,42,0
+random start,145,16,0
+random start,96,42,0
+random start,88,150,0
+random start,47,133,0
+random start,122,49,0
+random start,144,93,0
+random start,70,102,0
+random start,71,55,0
+random start,182,53,0
+random start,63,132,0
+random start,3,121,0
+random start,149,79,0
+random start,29,86,0
+random start,23,23,0
+random start,22,108,0
+random start,3,76,0
+random start,70,122,0
+random start,73,75,0
+random start,44,119,0
+random start,8,78,0
+random start,32,49,0
+random start,107,21,0
+random start,31,15,0
+random start,64,64,0
+random start,188,84,0
+random start,78,154,0
+random start,175,94,0
+random start,144,70,0
+random start,192,144,0
+random start,152,184,0
+random start,159,166,0
+random start,62,131,0
+random start,51,119,0
+random start,161,62,0
+random start,176,194,0
+random start,155,64,0
+random start,92,145,0
+random start,38,32,0
+random start,132,43,0
+random start,22,103,0
+random start,4,34,0
+random start,151,74,0
+random start,44,135,0
+random start,24,49,0
+random start,124,4,0
+random start,117,30,0
+random start,87,130,0
+random start,109,7,0
+random start,141,46,0
+random start,34,198,0
+random start,138,117,0
+random start,157,158,0
+random start,111,10,0
+random start,140,87,0
+random start,151,7,0
+random start,110,165,0
+random start,184,22,0
+random start,150,1,0
+random start,32,16,0
+random start,126,56,0
+random start,191,149,0
+random start,64,141,0
+random start,116,63,0
+random start,32,54,0
+random start,169,165,0
+random start,19,74,0
+random start,61,82,0
+random start,50,46,0
+random start,186,115,0
+random start,172,94,0
+random start,49,130,0
+random start,181,134,0
+random start,50,115,0
+random start,190,31,0
+random start,199,74,0
+random start,125,64,0
+random start,90,58,0
+random start,20,111,0
+random start,174,55,0
+random start,195,29,0
+random start,72,166,0
+random start,90,149,0
+random start,98,120,0
+random start,44,156,0
+random start,63,113,0
+random start,178,147,0
+random start,100,54,0
+random start,51,55,0
+random start,118,199,0
+random start,127,20,0
+random start,125,147,0
+random start,94,179,0
+random start,63,60,0
+random start,169,74,0
+random start,102,149,0
+random start,134,93,0
+random start,36,93,0
+random start,190,116,0
+random start,188,50,0
+random start,52,142,0
+random start,108,68,0
+random start,160,7,0
+random start,163,36,0
+random start,64,110,0
+random start,29,133,0
+random start,42,177,0
+random start,123,35,0
+random start,94,68,0
+random start,120,167,0
+random start,142,22,0
+random start,29,178,0
+random start,87,154,0
+random start,171,169,0
+random start,114,100,0
+random start,158,78,0
+random start,117,11,0
+random start,101,19,0
+random start,9,29,0
+random start,88,69,0
+random start,85,149,0
+random start,18,32,0
+random start,29,24,0
+random start,156,147,0
+random start,155,54,0
+random start,77,59,0
+random start,129,45,0
+random start,181,110,0
+random start,88,87,0
+random start,72,193,0
+random start,75,75,0
+random start,75,181,1
+random start,120,8,0
+random start,165,199,0
+random start,175,60,0
+random start,183,80,0
+random start,156,148,0
+random start,138,182,0
+random start,139,175,0
+random start,94,118,0
+random start,66,168,0
+random start,112,152,0
+random start,194,80,0
+random start,67,54,0
+random start,52,139,0
+random start,75,95,0
+random start,16,68,0
+random start,133,127,0
+random start,7,127,0
+random start,112,193,0
+random start,146,62,0
+random start,136,65,0
+random start,44,148,0
+random start,174,109,0
+random start,168,187,0
+random start,26,25,0
+random start,191,152,0
+random start,82,114,0
+random start,179,106,0
+random start,152,175,0
+random start,7,11,0
+random start,175,143,0
+random start,41,182,0
+random start,138,116,0
+random start,7,118,0
+random start,148,123,0
+random start,19,53,0
+random start,35,87,0
+random start,128,120,0
+random start,35,20,0
+random start,143,92,0
+random start,120,73,0
+random start,122,65,0
+random start,155,70,0
+random start,87,105,0
+random start,140,33,0
+random start,163,63,0
+random start,73,162,0
+random start,63,84,0
+random start,58,5,0
+random start,161,131,0
+random start,173,37,0
+random start,106,182,0
+random start,133,49,0
+random start,47,121,0
+random start,53,28,0
+random start,48,4,0
+random start,55,16,0
+random start,99,59,0
+random start,178,86,0
+random start,25,39,0
+random start,43,188,0
+random start,36,17,0
+random start,4,190,0
+random start,117,162,0
+random start,76,69,0
+random start,141,90,0
+random start,20,89,0
+random start,123,169,0
+random start,74,86,0
+random start,184,188,0
+random start,60,97,0
+random start,28,105,0
+random start,114,170,0
+random start,66,74,0
+random start,60,14,0
+random start,128,127,0
+random start,41,161,0
+random start,127,57,0
+random start,191,37,0
+random start,175,30,0
+random start,24,0,0
+random start,188,120,0
+random start,159,30,0
+random start,47,57,0
+random start,4,32,0
+random start,91,135,0
+random start,48,109,0
+random start,113,68,0
+random start,6,25,0
+random start,146,130,0
+random start,53,189,0
+random start,0,30,0
+random start,162,122,0
+random start,73,67,0
+random start,57,168,0
+random start,22,46,0
+random start,79,118,0
+random start,115,62,0
+random start,134,30,0
+random start,44,155,0
+random start,141,171,0
+random start,199,150,0
+random start,48,167,0
+random start,72,12,0
+random start,9,114,0
+random start,24,47,0
+random start,133,48,0
+random start,38,11,0
+random start,13,173,0
+random start,136,93,0
+random start,149,100,0
+random start,28,136,0
+random start,100,170,0
+random start,131,44,0
+random start,86,29,0
+random start,12,172,0
+random start,135,22,0
+random start,198,13,0
+random start,80,196,0
+random start,165,141,0
+random start,39,4,0
+random start,191,80,0
+random start,3,17,0
+random start,2,63,0
+random start,25,32,0
+random start,144,110,0
+random start,180,62,0
+random start,150,62,0
+random start,161,93,0
+random start,46,145,0
+random start,185,61,0
+random start,54,115,0
+random start,146,123,0
+random start,181,104,0
+random start,174,162,0
+random start,26,66,0
+random start,42,55,0
+random start,1,146,0
+random start,86,180,0
+random start,64,26,0
+random start,129,5,0
+random start,149,91,0
+random start,69,149,0
+random start,149,161,0
+random start,188,51,0
+random start,168,131,0
+random start,199,70,0
+random start,197,121,0
+random start,122,147,0
+random start,72,175,0
+random start,108,197,0
+random start,150,152,0
+random start,9,198,0
+random start,118,75,0
+random start,76,38,0
+random start,165,98,0
+random start,62,79,0
+random start,62,158,0
+random start,75,138,0
+random start,76,184,0
+random start,0,84,0
+random start,140,47,0
+random start,113,141,0
+random start,60,66,0
+random start,36,45,0
+random start,132,169,0
+random start,71,188,0
+random start,39,149,0
+random start,174,125,0
+random start,106,177,0
+random start,110,185,0
+random start,120,51,0
+random start,66,67,0
+random start,6,125,0
+random start,73,148,0
+random start,65,144,0
+random start,25,27,0
+random start,197,3,0
+random start,13,47,0
+random start,35,171,0
+random start,44,105,0
+random start,0,80,0
+random start,117,161,0
+random start,158,139,0
+random start,199,60,0
+random start,192,133,0
+random start,3,105,0
+random start,48,194,0
+random start,154,148,0
+random start,144,53,0
+random start,81,173,0
+random start,4,28,0
+random start,170,89,0
+random start,68,90,0
+random start,104,86,0
+random start,140,150,0
+random start,116,127,0
+random start,193,129,0
+random start,2,46,0
+random start,125,103,0
+random start,32,13,0
+random start,92,136,0
+random start,129,134,0
+random start,151,150,0
+random start,71,141,0
+random start,18,27,0
+random start,85,173,0
+random start,102,70,0
+random start,141,75,0
+random start,52,163,0
+random start,91,175,0
+random start,153,125,0
+random start,5,155,0
+random start,3,166,0
+random start,48,91,0
+random start,169,2,0
+random start,157,71,0
+random start,12,159,0
+random start,8,38,0
+random start,112,12,0
+random start,78,142,0
+random start,114,98,0
+random start,78,55,0
+random start,116,104,0
+random start,103,40,0
+random start,184,180,0
+random start,94,21,0
+random start,168,7,0
+random start,157,115,0
+random start,186,5,0
+random start,184,100,0
+random start,67,5,0
+random start,179,129,0
+random start,102,109,0
+random start,177,74,0
+random start,118,40,0
+random start,102,50,0
+random start,37,1,0
+random start,114,187,0
+random start,153,132,0
+random start,77,25,0
+random start,94,44,0
+random start,6,76,0
+random start,167,12,0
+random start,25,14,0
+random start,90,42,0
+random start,78,129,0
+random start,110,30,0
+random start,117,24,0
+random start,12,0,0
+random start,33,37,0
+random start,108,51,0
+random start,65,90,0
+random start,109,144,0
+random start,96,68,0
+random start,139,56,0
+random start,184,170,0
+random start,43,131,0
+random start,31,98,0
+random start,50,123,0
+random start,96,14,0
+random start,48,195,0
+random start,32,151,0
+random start,189,32,0
+random start,190,168,0
+random start,139,32,0
+random start,88,111,0
+random start,15,135,0
+random start,99,9,0
+random start,142,143,0
+random start,136,83,0
+random start,62,180,0
+random start,64,21,0
+random start,36,195,0
+random start,142,33,0
+random start,17,94,0
+random start,57,110,0
+random start,106,173,0
+random start,36,26,0
+random start,64,53,0
+random start,73,129,0
+random start,10,118,0
+random start,132,174,0
+random start,8,54,0
+random start,117,41,0
+random start,53,98,0
+random start,190,188,0
+random start,137,167,0
+random start,171,152,0
+random start,27,173,0
+random start,178,22,0
+random start,42,57,0
+random start,23,33,0
+random start,153,178,0
+random start,88,85,0
+random start,88,195,0
+random start,180,137,0
+random start,114,121,0
+random start,159,146,0
+random start,47,83,0
+random start,130,189,0
+random start,11,86,0
+random start,17,12,0
+random start,172,9,0
+random start,113,111,0
+random start,61,178,0
+random start,30,64,0
+random start,1,136,0
+random start,72,27,0
+random start,134,32,0
+random start,147,63,0
+random start,183,96,0
+random start,80,58,0
+random start,58,144,0
+random start,183,95,0
+random start,68,14,0
+random start,175,48,0
+random start,105,93,0
+random start,72,21,0
+random start,35,181,0
+random start,180,143,0
+random start,11,125,0
+random start,172,159,0
+random start,192,30,0
+random start,89,57,0
+random start,123,183,0
+random start,8,178,0
+random start,131,90,0
+random start,5,153,0
+random start,199,127,0
+random start,120,98,0
+random start,136,197,0
+random start,146,11,0
+random start,152,40,0
+random start,198,34,0
+random start,164,177,0
+random start,43,72,0
+random start,48,154,0
+random start,10,113,0
+random start,148,34,0
+random start,14,22,0
+random start,149,97,0
+random start,100,66,0
+random start,161,74,0
+random start,71,120,0
+random start,41,120,0
+random start,31,88,0
+random start,178,129,0
+random start,15,146,0
+random start,165,183,0
+random start,191,174,0
+random start,90,177,0
+random start,145,154,0
+random start,104,14,0
+random start,80,31,0
+random start,123,138,0
+random start,86,45,0
+random start,141,102,0
+random start,151,96,0
+random start,18,109,0
+random start,171,81,0
+random start,15,195,0
+random start,50,100,0
+random start,59,38,0
+random start,56,187,0
+random start,26,31,0
+random start,107,15,0
+random start,175,38,0
+random start,141,43,0
+random start,169,115,0
+random start,41,1,0
+random start,10,152,0
+random start,82,154,0
+random start,156,25,0
+random start,23,152,0
+random start,183,169,0
+random start,106,4,0
+random start,30,149,0
+random start,196,0,0
+random start,142,106,0
+random start,8,150,0
+random start,84,127,0
+random start,192,152,0
+random start,24,163,0
+random start,90,191,0
+random start,159,113,0
+random start,13,73,0
+random start,186,104,0
+random start,2,53,0
+random start,178,0,0
+random start,33,175,0
+random start,66,82,0
+random start,170,116,0
+random start,57,10,0
+random start,101,63,0
+random start,168,77,0
+random start,26,108,0
+random start,23,36,0
+random start,98,166,0
+random start,25,172,0
+random start,104,109,0
+random start,55,70,0
+random start,81,177,0
+random start,36,136,0
+random start,122,21,0
+random start,151,11,0
+random start,27,54,0
+random start,163,99,0
+random start,168,130,0
+random start,51,44,0
+random start,84,159,0
+random start,75,64,0
+random start,90,10,0
+random start,1,130,0
+random start,122,122,0
+random start,148,32,0
+random start,18,1,0
+random start,174,99,0
+random start,73,101,0
+random start,165,110,0
+random start,173,78,0
+random start,199,196,0
+random start,21,89,0
+random start,103,173,0
+random start,174,105,0
+random start,83,31,0
+random start,98,48,0
+random start,98,109,0
+random start,159,12,0
+random start,128,128,0
+random start,139,147,0
+random start,42,4,0
+random start,161,68,0
+random start,168,105,0
+random start,109,189,0
+random start,50,194,0
+random start,12,78,0
+random start,57,83,0
+random start,112,16,0
+random start,188,158,0
+random start,88,145,0
+random start,38,124,0
+random start,155,22,0
+random start,22,172,0
+random start,110,174,0
+random start,139,29,0
+random start,147,109,0
+random start,137,113,0
+random start,136,160,0
+random start,29,113,0
+random start,173,134,0
+random start,137,45,0
+random start,30,73,0
+random start,38,136,0
+random start,76,51,0
+random start,38,70,0
+random start,148,121,0
+random start,98,100,0
+random start,67,80,0
+random start,172,52,0
+random start,127,163,0
+random start,73,5,0
+random start,59,44,0
+random start,19,101,0
+random start,149,152,0
+random start,137,164,0
+random start,178,153,0
+random start,128,143,0
+random start,126,55,0
+random start,58,84,0
+random start,155,79,0
+random start,159,50,0
+random start,198,76,0
+random start,113,170,0
+random start,30,143,0
+random start,96,139,0
+random start,5,138,0
+random start,148,112,0
+random start,108,177,0
+random start,18,186,0
+random start,64,86,0
+random start,122,59,0
+random start,19,9,0
+random start,36,142,0
+random start,194,47,0
+random start,59,195,0
+random start,51,18,0
+random start,81,139,0
+random start,102,163,0
+random start,151,148,0
+random start,133,112,0
+random start,105,105,0
+random start,109,148,1
+random start,137,79,0
+random start,82,69,0
+random start,124,182,0
+random start,158,93,0
+random start,25,122,0
+random start,57,123,0
+random start,74,63,0
+random start,145,153,0
+random start,184,73,0
+random start,70,176,0
+random start,58,137,0
+random start,123,106,0
+random start,157,114,0
+random start,47,117,0
+random start,6,141,0
+random start,119,112,0
+random start,133,87,0
+random start,120,44,0
+random start,106,33,0
+random start,56,145,0
+random start,113,155,0
+random start,98,161,0
+random start,58,152,0
+random start,77,97,0
+random start,7,14,0
+random start,27,74,0
+random start,0,122,0
+random start,49,92,0
+random start,69,148,0
+random start,156,155,0
+random start,15,11,0
+random start,53,11,0
+random start,131,124,0
+random start,150,193,0
+random start,164,179,0
+random start,159,150,0
+random start,117,55,0
+random start,142,137,0
+random start,121,33,0
+random start,159,44,0
+random start,68,141,0
+random start,9,158,0
+random start,160,49,0
+random start,92,66,0
+random start,152,101,0
+random start,28,116,0
+random start,96,191,0
+random start,135,144,0
+random start,192,88,0
+random start,160,32,0
+random start,145,166,0
+random start,13,51,0
+random start,164,40,0
+random start,139,18,0
+random start,80,13,0
+random start,180,44,0
+random start,79,142,0
+random start,191,76,0
+random start,135,23,0
+random start,111,110,0
+random start,180,186,0
+random start,17,23,0
+random start,16,77,0
+random start,22,195,0
+random start,113,30,0
+random start,181,67,0
+random start,21,145,0
+random start,78,108,0
+random start,180,89,0
+random start,62,127,0
+random start,44,94,0
+random start,25,193,0
+random start,18,52,0
+random start,69,193,0
+random start,27,75,0
+random start,127,176,0
+random start,98,140,0
+random start,64,111,0
+random start,32,0,0
+random start,126,121,0
+random start,49,197,0
+random start,110,74,0
+random start,167,195,0
+random start,22,181,0
+random start,126,165,0
+random start,7,136,0
+random start,1,57,0
+random start,46,11,0
+random start,72,88,0
+random start,121,94,0
+random start,45,57,0
+random start,15,128,0
+random start,103,132,0
+random start,99,14,0
+random start,0,19,0
+random start,31,153,0
+random start,42,149,0
+random start,126,108,0
+random start,67,50,0
+random start,173,17,0
+random start,125,168,0
+random start,12,21,0
+random start,150,79,0
+random start,71,9,0
+random start,173,189,0
+random start,48,118,0
+random start,192,31,0
+random start,28,129,0
+random start,28,79,0
+random start,198,135,0
+random start,108,66,0
+random start,32,87,0
+random start,127,55,0
+random start,71,99,0
+random start,14,5,0
+random start,7,8,0
+random start,107,108,0
+random start,151,10,0
+random start,33,57,0
+random start,178,2,0
+random start,136,72,0
+random start,156,90,0
+random start,95,149,0
+random start,88,35,0
+random start,132,4,0
+random start,28,115,0
+random start,35,12,0
+random start,124,120,0
+random start,110,119,0
+random start,29,159,0
+random start,95,73,0
+random start,184,119,0
+random start,112,166,0
+random start,155,91,0
+random start,174,188,0
+random start,137,158,0
+random start,182,59,0
+random start,131,134,0
+random start,16,35,0
+random start,108,129,0
+random start,57,133,0
+random start,147,135,0
+random start,60,27,0
+random start,168,54,0
+random start,33,127,0
+random start,48,159,0
+random start,194,186,0
+random start,80,89,0
+random start,105,167,0
+random start,13,85,0
+random start,21,76,0
+random start,7,193,0
+random start,174,145,0
+random start,148,131,0
+random start,198,192,0
+random start,62,119,0
+random start,154,24,0
+random start,86,166,0
+random start,186,78,0
+random start,67,170,0
+random start,100,36,0
+random start,187,84,0
+random start,73,54,0
+random start,194,172,1
+random start,80,101,0
+random start,51,84,0
+random start,95,5,0
+random start,62,157,0
+random start,48,140,0
+random start,43,54,0
+random start,188,105,0
+random start,169,184,0
+random start,57,23,0
+random start,98,51,0
+random start,130,118,0
+random start,144,174,0
+random start,187,53,0
+random start,58,75,0
+random start,71,159,0
+random start,3,115,0
+random start,138,190,0
+random start,18,102,0
+random start,135,137,0
+random start,37,179,0
+random start,105,44,0
+random start,160,91,0
+random start,83,33,0
+random start,5,73,0
+random start,147,96,0
+random start,178,107,0
+random start,172,173,0
+random start,119,54,0
+random start,28,31,0
+random start,12,68,0
+random start,184,7,0
+random start,39,0,0
+random start,196,72,0
+random start,147,74,0
+random start,128,115,0
+random start,25,71,0
+random start,85,35,0
+random start,92,193,0
+random start,1,112,0
+random start,167,61,0
+random start,4,79,0
+random start,4,180,0
+random start,99,96,0
+random start,34,86,0
+random start,154,96,0
+random start,17,159,0
+random start,61,126,0
+random start,63,58,0
+random start,186,4,0
+random start,61,113,0
+random start,4,3,0
+random start,117,50,0
+random start,14,119,0
+random start,168,143,0
+random start,38,38,0
+random start,6,158,0
+random start,99,35,0
+random start,10,180,0
+random start,170,175,0
+random start,137,170,0
+random start,163,102,0
+random start,91,142,0
+random start,17,183,0
+random start,198,158,0
+random start,0,160,0
+random start,31,177,0
+random start,61,42,0
+random start,3,73,0
+random start,177,168,0
+random start,67,141,0
+random start,148,167,0
+random start,139,30,0
+random start,124,157,0
+random start,180,164,0
+random start,67,130,0
+random start,93,115,0
+random start,145,17,0
+random start,69,0,0
+random start,88,43,0
+random start,40,14,0
+random start,34,168,0
+random start,6,120,0
+random start,122,10,0
+random start,43,68,0
+random start,198,161,0
+random start,179,187,0
+random start,112,106,0
+random start,40,73,0
+random start,15,60,0
+random start,134,85,0
+random start,171,38,0
+random start,29,97,0
+random start,48,19,0
+random start,85,168,0
+random start,60,116,0
+random start,178,177,0
+random start,194,42,0
+random start,16,119,0
+random start,2,181,0
+random start,55,68,0
+random start,136,185,0
+random start,93,54,0
+random start,155,102,0
+random start,199,198,0
+random start,193,37,0
+random start,173,43,0
+random start,177,18,0
+random start,160,43,0
+random start,118,48,0
+random start,46,199,0
+random start,143,193,0
+random start,118,33,0
+random start,185,86,0
+random start,70,113,0
+random start,196,103,0
+random start,96,122,0
+random start,164,116,0
+random start,110,124,0
+random start,61,121,0
+random start,40,171,0
+random start,26,199,0
+random start,195,196,0
+random start,196,51,0
+random start,109,141,0
+random start,167,134,0
+random start,163,39,0
+random start,188,17,0
+random start,102,77,0
+random start,91,144,0
+random start,133,192,0
+random start,49,97,0
+random start,157,97,0
+random start,69,99,0
+random start,27,114,0
+random start,171,4,0
+random start,55,4,0
+random start,198,155,0
+random start,132,97,0
+random start,88,138,0
+random start,102,43,0
+random start,29,26,0
+random start,73,151,0
+random start,173,115,0
+random start,124,63,0
+random start,195,160,0
+random start,189,117,0
+random start,150,165,0
+random start,25,189,0
+random start,108,102,0
+random start,14,15,0
+random start,109,103,0
+random start,185,118,0
+random start,80,55,0
+random start,29,115,0
+random start,97,16,0
+random start,5,147,0
+random start,142,82,0
+random start,120,56,0
+random start,117,198,0
+random start,99,169,0
+random start,159,81,0
+random start,25,142,0
+random start,26,152,0
+cluster,70,60,0
+cluster,71,60,0
+cluster,70,59,0
+cluster,69,60,0
+cluster,70,61,0
+cluster,69,59,0
+cluster,71,61,0
+cluster,69,61,0
+cluster,71,59,0
+cluster,70,62,0
+cluster,72,60,0
+cluster,68,60,0
+cluster,70,58,0
+cluster,72,59,0
+cluster,72,61,0
+cluster,69,62,0
+cluster,69,58,0
+cluster,71,58,0
+cluster,68,61,0
+cluster,68,59,0
+cluster,71,62,0
+cluster,72,62,0
+cluster,72,58,0
+cluster,68,62,0
+cluster,68,58,0
+cluster,67,60,0
+cluster,73,60,0
+cluster,70,63,0
+cluster,70,57,0
+cluster,67,59,0
+cluster,71,57,0
+cluster,69,57,0
+cluster,71,63,0
+cluster,73,61,0
+cluster,67,61,0
+cluster,73,59,0
+cluster,69,63,0
+cluster,72,63,0
+cluster,68,63,0
+cluster,67,58,0
+cluster,68,57,0
+cluster,73,62,0
+cluster,73,58,0
+cluster,72,57,0
+cluster,67,62,0
+cluster,74,60,0
+cluster,70,56,0
+cluster,66,60,0
+cluster,70,64,0
+cluster,71,64,0
+cluster,69,64,0
+cluster,69,56,0
+cluster,74,61,0
+cluster,74,59,0
+cluster,66,59,0
+cluster,66,61,0
+cluster,71,56,0
+cluster,73,57,0
+cluster,67,63,0
+cluster,67,57,0
+cluster,73,63,0
+cluster,72,56,0
+cluster,66,62,0
+cluster,74,58,0
+cluster,74,62,0
+cluster,66,58,0
+cluster,72,64,0
+cluster,68,64,0
+cluster,68,56,0
+cluster,75,60,0
+cluster,65,60,0
+cluster,67,56,0
+cluster,70,65,0
+cluster,70,55,0
+cluster,73,64,0
+cluster,67,64,0
+cluster,74,63,0
+cluster,66,57,0
+cluster,66,63,0
+cluster,74,57,0
+cluster,73,56,0
+cluster,65,59,0
+cluster,69,55,0
+cluster,71,55,0
+cluster,75,61,0
+cluster,75,59,0
+cluster,71,65,0
+cluster,69,65,0
+cluster,65,61,0
+cluster,75,58,0
+cluster,68,55,0
+cluster,72,55,0
+cluster,72,65,0
+cluster,65,62,0
+cluster,65,58,0
+cluster,68,65,0
+cluster,75,62,0
+cluster,74,64,0
+cluster,66,56,0
+cluster,66,64,0
+cluster,74,56,0
+cluster,67,65,0
+cluster,75,57,0
+cluster,75,63,0
+cluster,67,55,0
+cluster,73,65,0
+cluster,65,57,0
+cluster,65,63,0
+cluster,73,55,0
+cluster,76,60,0
+cluster,64,60,0
+cluster,70,54,0
+cluster,70,66,0
+cluster,71,54,0
+cluster,69,54,0
+cluster,64,59,0
+cluster,69,66,0
+cluster,64,61,0
+cluster,71,66,0
+cluster,76,61,0
+cluster,76,59,0
+cluster,68,66,0
+cluster,64,58,0
+cluster,76,58,0
+cluster,76,62,0
+cluster,72,54,0
+cluster,72,66,0
+cluster,64,62,0
+cluster,68,54,0
+cluster,74,55,0
+cluster,66,55,0
+cluster,65,56,0
+cluster,66,65,0
+cluster,74,65,0
+cluster,75,56,0
+cluster,65,64,0
+cluster,75,64,0
+cluster,76,57,0
+cluster,76,63,0
+cluster,67,66,0
+cluster,67,54,0
+cluster,64,63,0
+cluster,64,57,0
+cluster,73,66,0
+cluster,73,54,0
+cluster,70,67,0
+cluster,63,60,0
+cluster,77,60,0
+cluster,70,53,0
+cluster,69,53,0
+cluster,65,65,0
+cluster,77,59,0
+cluster,63,61,0
+cluster,69,67,0
+cluster,75,65,0
+cluster,71,53,0
+cluster,75,55,0
+cluster,77,61,0
+cluster,71,67,0
+cluster,63,59,0
+cluster,65,55,0
+cluster,66,54,0
+cluster,66,66,0
+cluster,74,66,0
+cluster,76,64,0
+cluster,74,54,0
+cluster,64,64,0
+cluster,64,56,0
+cluster,76,56,0
+cluster,63,58,0
+cluster,72,67,0
+cluster,63,62,0
+cluster,72,53,0
+cluster,77,58,0
+cluster,68,53,0
+cluster,68,67,0
+cluster,77,62,0
+cluster,77,57,0
+cluster,73,53,0
+cluster,63,63,0
+cluster,67,53,0
+cluster,73,67,0
+cluster,77,63,0
+cluster,67,67,0
+cluster,63,57,0
+cluster,64,55,0
+cluster,64,65,0
+cluster,75,66,0
+cluster,75,54,0
+cluster,65,54,0
+cluster,76,65,0
+cluster,76,55,0
+cluster,65,66,0
+cluster,70,68,0
+cluster,78,60,0
+cluster,70,52,0
+cluster,62,60,0
+cluster,62,59,0
+cluster,62,61,0
+cluster,71,68,0
+cluster,66,67,0
+cluster,69,68,0
+cluster,77,64,0
+cluster,78,61,0
+cluster,78,59,0
+cluster,66,53,0
+cluster,77,56,0
+cluster,63,56,0
+cluster,63,64,0
+cluster,74,53,0
+cluster,74,67,0
+cluster,71,52,0
+cluster,69,52,0
+cluster,72,52,0
+cluster,72,68,0
+cluster,68,52,0
+cluster,78,58,0
+cluster,78,62,0
+cluster,62,62,0
+cluster,68,68,0
+cluster,62,58,0
+cluster,64,54,0
+cluster,64,66,0
+cluster,76,66,0
+cluster,76,54,0
+cluster,78,63,0
+cluster,62,63,0
+cluster,62,57,0
+cluster,73,52,0
+cluster,73,68,0
+cluster,67,68,0
+cluster,67,52,0
+cluster,78,57,0
+cluster,75,53,0
+cluster,65,67,0
+cluster,63,55,0
+cluster,77,65,0
+cluster,65,53,0
+cluster,63,65,0
+cluster,77,55,0
+cluster,75,67,0
+cluster,78,64,0
+cluster,62,64,0
+cluster,66,68,0
+cluster,66,52,0
+cluster,74,52,0
+cluster,74,68,0
+cluster,62,56,0
+cluster,78,56,0
+cluster,61,60,0
+cluster,79,60,1
+cluster,70,51,0
+cluster,70,69,0
+cluster,79,59,0
+cluster,69,69,0
+cluster,71,69,0
+cluster,71,51,0
+cluster,61,61,0
+cluster,79,61,0
+cluster,61,59,0
+cluster,69,51,0
+cluster,63,54,0
+cluster,76,53,0
+cluster,68,69,0
+cluster,77,66,0
+cluster,72,69,0
+cluster,76,67,0
+cluster,64,67,0
+cluster,68,51,0
+cluster,64,53,0
+cluster,77,54,0
+cluster,61,58,0
+cluster,61,62,0
+cluster,63,66,0
+cluster,72,51,0
+cluster,79,62,0
+cluster,79,58,0
+cluster,75,68,0
+cluster,62,55,0
+cluster,78,65,0
+cluster,75,52,0
+cluster,65,52,0
+cluster,78,55,0
+cluster,65,68,0
+cluster,62,65,0
+cluster,61,57,0
+cluster,79,57,0
+cluster,79,63,0
+cluster,73,51,0
+cluster,61,63,0
+cluster,73,69,0
+cluster,67,69,0
+cluster,67,51,0
+cluster,66,69,0
+cluster,74,51,0
+cluster,61,64,0
+cluster,61,56,0
+cluster,79,56,0
+cluster,66,51,0
+cluster,74,69,0
+cluster,79,64,0
+cluster,77,67,0
+cluster,63,53,0
+cluster,77,53,0
+cluster,63,67,0
+cluster,60,60,0
+cluster,78,66,0
+cluster,76,68,0
+cluster,76,52,0
+cluster,64,52,0
+cluster,80,60,0
+cluster,70,70,0
+cluster,70,50,0
+cluster,64,68,0
+cluster,62,54,0
+cluster,78,54,0
+cluster,62,66,0
+cluster,71,70,0
+cluster,60,59,0
+cluster,71,50,0
+cluster,69,50,0
+cluster,60,61,0
+cluster,80,61,0
+cluster,80,59,0
+cluster,69,70,0
+cluster,72,70,0
+cluster,80,62,0
+cluster,68,70,0
+cluster,80,58,0
+cluster,72,50,0
+cluster,68,50,0
+cluster,60,62,0
+cluster,60,58,0
+cluster,61,55,0
+cluster,75,69,0
+cluster,65,51,0
+cluster,65,69,0
+cluster,61,65,0
+cluster,79,55,0
+cluster,75,51,0
+cluster,79,65,0
+cluster,73,70,0
+cluster,80,63,0
+cluster,67,50,0
+cluster,67,70,0
+cluster,80,57,0
+cluster,73,50,0
+cluster,60,63,0
+cluster,60,57,0
+cluster,77,52,0
+cluster,63,52,0
+cluster,62,67,0
+cluster,77,68,0
+cluster,78,53,0
+cluster,62,53,0
+cluster,63,68,0
+cluster,78,67,0
+cluster,80,64,0
+cluster,74,70,0
+cluster,60,56,0
+cluster,60,64,0
+cluster,80,56,0
+cluster,66,50,0
+cluster,74,50,0
+cluster,66,70,0
+cluster,64,69,0
+cluster,61,66,0
+cluster,79,54,0
+cluster,76,51,0
+cluster,64,51,0
+cluster,76,69,0
+cluster,79,66,0
+cluster,61,54,0
+cluster,70,49,0
+cluster,81,60,1
+cluster,59,60,0
+cluster,70,71,0
+cluster,69,49,0
+cluster,81,61,0
+cluster,59,61,0
+cluster,71,71,0
+cluster,81,59,1
+cluster,59,59,0
+cluster,71,49,0
+cluster,69,71,0
+cluster,75,70,0
+cluster,81,58,0
+cluster,72,71,0
+cluster,80,55,0
+cluster,59,62,0
+cluster,81,62,0
+cluster,59,58,0
+cluster,65,70,0
+cluster,60,65,0
+cluster,80,65,0
+cluster,60,55,0
+cluster,68,71,0
+cluster,68,49,0
+cluster,72,49,0
+cluster,65,50,0
+cluster,75,50,0
+cluster,62,52,0
+cluster,78,68,0
+cluster,62,68,0
+cluster,78,52,0
+cluster,59,63,0
+cluster,61,67,0
+cluster,81,57,0
+cluster,81,63,0
+cluster,63,51,0
+cluster,63,69,0
+cluster,59,57,0
+cluster,77,69,0
+cluster,67,49,0
+cluster,67,71,0
+cluster,77,51,0
+cluster,73,71,0
+cluster,79,53,0
+cluster,79,67,0
+cluster,73,49,0
+cluster,61,53,0
+cluster,76,50,0
+cluster,80,54,0
+cluster,64,70,0
+cluster,80,66,0
+cluster,64,50,0
+cluster,60,54,0
+cluster,76,70,0
+cluster,60,66,0
+cluster,59,64,0
+cluster,66,71,0
+cluster,81,56,0
+cluster,59,56,0
+cluster,74,71,0
+cluster,81,64,0
+cluster,74,49,0
+cluster,66,49,0
+cluster,70,48,0
+cluster,58,60,0
+cluster,82,60,0
+cluster,70,72,0
+cluster,61,52,0
+cluster,62,69,0
+cluster,78,69,0
+cluster,71,48,0
+cluster,69,72,0
+cluster,69,48,0
+cluster,61,68,0
+cluster,58,59,0
+cluster,62,51,0
+cluster,79,68,0
+cluster,82,59,0
+cluster,58,61,0
+cluster,82,61,0
+cluster,71,72,0
+cluster,79,52,0
+cluster,78,51,0
+cluster,75,49,0
+cluster,81,55,0
+cluster,59,65,0
+cluster,81,65,0
+cluster,59,55,0
+cluster,75,71,0
+cluster,65,49,0
+cluster,65,71,0
+cluster,82,62,0
+cluster,82,58,0
+cluster,68,72,0
+cluster,72,48,0
+cluster,58,62,0
+cluster,72,72,0
+cluster,58,58,0
+cluster,68,48,0
+cluster,77,50,0
+cluster,60,53,0
+cluster,77,70,0
+cluster,63,50,0
+cluster,80,67,0
+cluster,63,70,0
+cluster,80,53,0
+cluster,60,67,0
+cluster,73,72,0
+cluster,67,72,0
+cluster,82,57,0
+cluster,67,48,0
+cluster,73,48,0
+cluster,58,63,0
+cluster,58,57,0
+cluster,82,63,0
+cluster,76,71,0
+cluster,64,71,0
+cluster,59,66,0
+cluster,76,49,0
+cluster,64,49,0
+cluster,81,66,0
+cluster,81,54,0
+cluster,59,54,0
+cluster,58,64,0
+cluster,82,64,0
+cluster,82,56,0
+cluster,74,48,0
+cluster,58,56,0
+cluster,66,72,0
+cluster,66,48,0
+cluster,74,72,0
+cluster,61,51,0
+cluster,79,51,0
+cluster,79,69,0
+cluster,61,69,0
+cluster,78,50,0
+cluster,78,70,0
+cluster,62,70,0
+cluster,62,50,0
+cluster,80,68,0
+cluster,80,52,0
+cluster,60,68,0
+cluster,60,52,0
+cluster,83,60,0
+cluster,65,48,0
+cluster,75,48,0
+cluster,58,65,0
+cluster,70,47,0
+cluster,82,55,0
+cluster,82,65,0
+cluster,70,73,0
+cluster,58,55,0
+cluster,75,72,0
+cluster,57,60,0
+cluster,65,72,0
+cluster,63,49,0
+cluster,83,61,0
+cluster,71,73,0
+cluster,69,47,0
+cluster,59,67,0
+cluster,57,61,0
+cluster,57,59,0
+cluster,63,71,0
+cluster,83,59,0
+cluster,59,53,0
+cluster,77,49,0
+cluster,71,47,0
+cluster,81,67,0
+cluster,81,53,0
+cluster,77,71,0
+cluster,69,73,0
+cluster,57,62,0
+cluster,68,73,0
+cluster,68,47,0
+cluster,83,62,0
+cluster,83,58,1
+cluster,57,58,0
+cluster,72,73,0
+cluster,72,47,0
+cluster,57,63,0
+cluster,57,57,0
+cluster,67,73,0
+cluster,67,47,0
+cluster,73,73,0
+cluster,73,47,0
+cluster,83,57,0
+cluster,83,63,0
+cluster,76,72,0
+cluster,64,72,0
+cluster,82,66,0
+cluster,58,66,0
+cluster,58,54,0
+cluster,76,48,0
+cluster,82,54,0
+cluster,64,48,0
+cluster,60,69,0
+cluster,80,51,0
+cluster,79,70,0
+cluster,61,50,0
+cluster,79,50,0
+cluster,60,51,0
+cluster,61,70,0
+cluster,80,69,0
+cluster,66,47,0
+cluster,59,68,0
+cluster,83,56,0
+cluster,74,47,0
+cluster,81,68,0
+cluster,66,73,0
+cluster,81,52,0
+cluster,59,52,0
+cluster,57,64,0
+cluster,57,56,0
+cluster,74,73,0
+cluster,83,64,0
+cluster,62,71,0
+cluster,78,71,0
+cluster,62,49,0
+cluster,78,49,0
+cluster,63,48,0
+cluster,77,72,0
+cluster,58,67,0
+cluster,63,72,0
+cluster,82,53,0
+cluster,58,53,0
+cluster,77,48,0
+cluster,82,67,0
+cluster,57,55,0
+cluster,75,73,0
+cluster,57,65,0
+cluster,83,65,0
+cluster,75,47,0
+cluster,65,47,0
+cluster,65,73,0
+cluster,83,55,0
+cluster,70,46,0
+cluster,84,60,0
+cluster,70,74,0
+cluster,56,60,0
+cluster,69,74,0
+cluster,69,46,0
+cluster,71,46,0
+cluster,71,74,0
+cluster,84,59,0
+cluster,56,59,0
+cluster,56,61,0
+cluster,84,61,0
+cluster,72,46,0
+cluster,56,62,0
+cluster,56,58,0
+cluster,60,50,0
+cluster,80,70,0
+cluster,68,46,0
+cluster,80,50,0
+cluster,72,74,0
+cluster,68,74,0
+cluster,60,70,0
+cluster,84,58,1
+cluster,84,62,0
+cluster,61,71,0
+cluster,81,51,0
+cluster,59,51,0
+cluster,79,49,0
+cluster,61,49,0
+cluster,81,69,0
+cluster,59,69,0
+cluster,79,71,0
+cluster,56,57,0
+cluster,76,47,0
+cluster,76,73,0
+cluster,73,74,0
+cluster,57,54,0
+cluster,67,74,0
+cluster,84,57,1
+cluster,57,66,0
+cluster,84,63,0
+cluster,83,54,0
+cluster,73,46,0
+cluster,83,66,0
+cluster,67,46,0
+cluster,64,73,0
+cluster,56,63,0
+cluster,64,47,0
+cluster,82,68,0
+cluster,58,52,0
+cluster,78,48,0
+cluster,58,68,0
+cluster,62,48,0
+cluster,82,52,0
+cluster,62,72,0
+cluster,78,72,0
+cluster,84,56,1
+cluster,56,64,0
+cluster,56,56,0
+cluster,66,74,0
+cluster,74,46,0
+cluster,66,46,0
+cluster,74,74,0
+cluster,84,64,0
+cluster,57,53,0
+cluster,83,53,0
+cluster,63,73,0
+cluster,57,67,0
+cluster,77,47,0
+cluster,77,73,0
+cluster,63,47,0
+cluster,83,67,0
+cluster,84,65,0
+cluster,60,49,0
+cluster,80,49,0
+cluster,81,50,0
+cluster,65,74,0
+cluster,80,71,0
+cluster,56,65,0
+cluster,75,46,0
+cluster,65,46,0
+cluster,84,55,0
+cluster,59,50,0
+cluster,75,74,0
+cluster,81,70,0
+cluster,56,55,0
+cluster,59,70,0
+cluster,60,71,0
+cluster,58,69,0
+cluster,79,48,0
+cluster,70,45,0
+cluster,58,51,0
+cluster,79,72,0
+cluster,85,60,0
+cluster,82,51,0
+cluster,61,48,0
+cluster,55,60,0
+cluster,70,75,0
+cluster,61,72,0
+cluster,82,69,0
+cluster,55,61,0
+cluster,71,45,0
+cluster,85,61,0
+cluster,69,75,0
+cluster,85,59,0
+cluster,55,59,0
+cluster,69,45,0
+cluster,71,75,0
+cluster,85,62,0
+cluster,68,45,0
+cluster,55,62,0
+cluster,55,58,0
+cluster,72,75,0
+cluster,72,45,0
+cluster,68,75,0
+cluster,85,58,0
+cluster,56,54,0
+cluster,64,74,0
+cluster,56,66,0
+cluster,76,46,0
+cluster,84,66,0
+cluster,76,74,0
+cluster,84,54,0
+cluster,64,46,0
+cluster,62,47,0
+cluster,78,47,0
+cluster,62,73,0
+cluster,57,52,0
+cluster,57,68,0
+cluster,83,68,0
+cluster,78,73,0
+cluster,83,52,0
+cluster,67,75,0
+cluster,67,45,0
+cluster,73,75,0
+cluster,73,45,0
+cluster,55,57,0
+cluster,85,63,0
+cluster,85,57,1
+cluster,55,63,0
+cluster,74,45,0
+cluster,74,75,0
+cluster,55,64,0
+cluster,85,56,0
+cluster,66,45,0
+cluster,85,64,0
+cluster,55,56,0
+cluster,66,75,0
+cluster,81,49,0
+cluster,81,71,0
+cluster,59,49,0
+cluster,59,71,0
+cluster,80,72,0
+cluster,80,48,0
+cluster,82,50,0
+cluster,60,72,0
+cluster,58,70,0
+cluster,60,48,0
+cluster,82,70,0
+cluster,58,50,0
+cluster,63,74,0
+cluster,56,53,0
+cluster,84,53,0
+cluster,56,67,0
+cluster,77,46,0
+cluster,63,46,0
+cluster,77,74,0
+cluster,84,67,0
+cluster,61,73,0
+cluster,83,69,0
+cluster,85,65,0
+cluster,57,69,0
+cluster,57,51,0
+cluster,83,51,0
+cluster,65,45,0
+cluster,65,75,0
+cluster,55,65,0
+cluster,61,47,0
+cluster,85,55,0
+cluster,75,45,0
+cluster,79,47,0
+cluster,75,75,0
+cluster,79,73,0
+cluster,55,55,0
+cluster,70,76,0
+cluster,54,60,0
+cluster,86,60,0
+cluster,70,44,0
+cluster,71,44,0
+cluster,54,61,0
+cluster,86,61,0
+cluster,54,59,0
+cluster,86,59,0
+cluster,69,44,0
+cluster,69,76,0
+cluster,71,76,0
+cluster,84,68,0
+cluster,72,76,0
+cluster,62,74,0
+cluster,86,58,0
+cluster,78,74,0
+cluster,56,68,0
+cluster,68,76,0
+cluster,56,52,0
+cluster,78,46,0
+cluster,54,62,0
+cluster,62,46,0
+cluster,72,44,0
+cluster,84,52,0
+cluster,86,62,0
+cluster,54,58,0
+cluster,68,44,0
+cluster,64,45,0
+cluster,55,66,0
+cluster,85,54,0
+cluster,55,54,0
+cluster,76,45,0
+cluster,85,66,0
+cluster,76,75,0
+cluster,64,75,0
+cluster,67,44,0
+cluster,58,71,0
+cluster,81,48,0
+cluster,59,72,0
+cluster,73,44,0
+cluster,54,63,0
+cluster,54,57,0
+cluster,59,48,0
+cluster,86,63,0
+cluster,67,76,0
+cluster,81,72,0
+cluster,86,57,0
+cluster,58,49,0
+cluster,82,49,0
+cluster,73,76,0
+cluster,82,71,0
+cluster,83,50,0
+cluster,60,47,0
+cluster,57,50,0
+cluster,60,73,0
+cluster,57,70,0
+cluster,80,73,0
+cluster,80,47,0
+cluster,83,70,0
+cluster,86,56,0
+cluster,74,76,0
+cluster,66,76,0
+cluster,54,64,0
+cluster,74,44,0
+cluster,66,44,0
+cluster,54,56,0
+cluster,86,64,0
+cluster,55,67,0
+cluster,85,67,0
+cluster,55,53,0
+cluster,77,45,0
+cluster,77,75,0
+cluster,63,75,0
+cluster,85,53,0
+cluster,63,45,0
+cluster,61,46,0
+cluster,56,69,0
+cluster,79,46,0
+cluster,79,74,0
+cluster,84,51,0
+cluster,56,51,0
+cluster,84,69,0
+cluster,61,74,0
+cluster,86,55,0
+cluster,54,55,0
+cluster,65,44,0
+cluster,65,76,0
+cluster,75,76,0
+cluster,54,65,0
+cluster,86,65,0
+cluster,75,44,0
+cluster,58,72,0
+cluster,82,72,0
+cluster,58,48,0
+cluster,82,48,0
+cluster,53,60,0
+cluster,62,45,0
+cluster,85,52,0
+cluster,70,77,0
+cluster,55,52,0
+cluster,70,43,0
+cluster,78,75,0
+cluster,55,68,0
+cluster,62,75,0
+cluster,85,68,0
+cluster,87,60,0
+cluster,78,45,0
+cluster,57,49,0
+cluster,71,77,0
+cluster,53,59,0
+cluster,53,61,0
+cluster,59,47,0
+cluster,83,49,0
+cluster,87,59,0
+cluster,81,73,0
+cluster,69,77,0
+cluster,69,43,0
+cluster,71,43,0
+cluster,81,47,0
+cluster,59,73,0
+cluster,57,71,0
+cluster,87,61,0
+cluster,83,71,0
+cluster,54,66,0
+cluster,64,76,0
+cluster,64,44,0
+cluster,76,44,0
+cluster,86,54,0
+cluster,76,76,0
+cluster,54,54,0
+cluster,86,66,0
+cluster,72,43,0
+cluster,53,62,0
+cluster,68,43,0
+cluster,87,62,0
+cluster,68,77,0
+cluster,53,58,0
+cluster,72,77,0
+cluster,87,58,0
+cluster,80,74,0
+cluster,84,50,0
+cluster,60,74,0
+cluster,80,46,0
+cluster,60,46,0
+cluster,56,70,0
+cluster,56,50,0
+cluster,84,70,0
+cluster,73,77,0
+cluster,53,57,0
+cluster,87,63,0
+cluster,67,43,0
+cluster,73,43,0
+cluster,67,77,0
+cluster,87,57,0
+cluster,53,63,0
+cluster,77,76,0
+cluster,66,43,0
+cluster,87,64,0
+cluster,87,56,0
+cluster,86,53,0
+cluster,66,77,0
+cluster,86,67,0
+cluster,54,53,0
+cluster,77,44,0
+cluster,63,44,0
+cluster,53,56,0
+cluster,74,77,0
+cluster,74,43,0
+cluster,63,76,0
+cluster,53,64,0
+cluster,54,67,0
+cluster,79,75,0
+cluster,61,45,0
+cluster,85,51,0
+cluster,85,69,0
+cluster,55,51,0
+cluster,55,69,0
+cluster,61,75,0
+cluster,79,45,0
+cluster,57,72,0
+cluster,82,73,0
+cluster,82,47,0
+cluster,58,47,0
+cluster,57,48,0
+cluster,83,72,0
+cluster,83,48,0
+cluster,58,73,0
+cluster,53,55,0
+cluster,53,65,0
+cluster,87,55,0
+cluster,65,43,0
+cluster,87,65,0
+cluster,75,77,0
+cluster,65,77,0
+cluster,75,43,0
+cluster,56,71,0
+cluster,81,74,0
+cluster,84,71,0
+cluster,59,46,0
+cluster,56,49,0
+cluster,84,49,0
+cluster,59,74,0
+cluster,81,46,0
+cluster,78,76,0
+cluster,78,44,0
+cluster,54,52,0
+cluster,62,76,0
+cluster,86,52,0
+cluster,62,44,0
+cluster,86,68,0
+cluster,54,68,0
+cluster,70,78,0
+cluster,70,42,0
+cluster,88,60,0
+cluster,52,60,0
+cluster,71,42,0
+cluster,76,43,0
+cluster,64,43,0
+cluster,85,50,0
+cluster,55,70,0
+cluster,80,75,0
+cluster,76,77,0
+cluster,55,50,0
+cluster,85,70,0
+cluster,60,45,0
+cluster,87,54,0
+cluster,60,75,0
+cluster,71,78,0
+cluster,53,66,0
+cluster,80,45,0

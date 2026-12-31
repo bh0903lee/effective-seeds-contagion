@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+/simulator/simulator
+/output/
+/raw/
+/new_data/
+/new_results/
+/my_runs.csv
+/timing_scope/out/
+/calibrated_equal/out/
+/ancestor_clusters/out/
+/ancestor_clusters/contact_process
+/ancestor_clusters/overlap
+/ancestor_clusters/contact_snapshot
+/timing_scope/graphs/
+.venv/

@@ -1,0 +1,13 @@
+summary,quantity,comparisons,incomplete,status,same direction,higher,lower,not detected
+M_contrasts,lny,18,0,complete,18,,,
+M_contrasts,lB,18,0,complete,18,,,
+W_differences,y,48,0,complete,,20,20,8
+W_differences,lB,48,0,complete,,20,20,8
+S_contrasts,y,27,0,complete,27,,,
+S_contrasts,lB,27,0,complete,27,,,
+G_contrasts,y,12,0,complete,11,,,1
+G_contrasts,lB,12,0,complete,12,,,
+N_contrasts,y,8,0,complete,6,,,2
+N_contrasts,lB,8,0,complete,7,,,1
+K_contrasts,lny,6,0,complete,,,,6
+K_contrasts,lB,6,0,complete,,,,6

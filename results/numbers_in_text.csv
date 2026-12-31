@@ -1,0 +1,199 @@
+number,place,statement,value,source,calculation
+walk_length_base,III C,"hops of a walk, base",6,config/experiments.json,settings
+walk_length_long,III C,"hops of a walk, long",12,config/experiments.json,settings
+walk_length_slow,III C,"hops of a walk, slow",6,config/experiments.json,settings
+recovery_probability_base,III C,"probability of recovery per step, base",0.4,config/experiments.json,settings
+recovery_probability_long,III C,"probability of recovery per step, long",0.4,config/experiments.json,settings
+recovery_probability_slow,III C,"probability of recovery per step, slow",0.2,config/experiments.json,settings
+initially_active_160,III C,initially active sites at L = 160 (1% of the sites),256,analysis/common.py: initial_sites,L*L // 100
+initially_active_320,III C,initially active sites at L = 320 (1% of the sites),1024,analysis/common.py: initial_sites,L*L // 100
+coin_h,"III B, Table I",h of COIN (printed as 1/2),0.5,config/experiments.json,main.coin_h
+loss_c,"III B, Table I",c of LOSS,0.06,config/experiments.json,main.loss_c
+loss_xor_critical_distance,III B,"largest relative distance of the estimated critical points of LOSS and XOR, % (the text gives the bound, within 3%)",2.82,results/summaries/critical_points.csv: beta_c,max |LOSS/XOR - 1|
+fade_f_base,Fig. 3 caption,"f of FADE, base",0.8143,data/main/*/fade_calibration.csv,equal contaminated arrivals of FADE and XOR
+snapshot_lattice,Fig. 3 caption,lattice size of the example runs,64,config/experiments.json,illustration.L
+snapshot_sites,Fig. 3 caption,initially active sites of the example runs,40,config/experiments.json,illustration.k
+epsilon_matched,III C,"relative distance of distance matching, which also sets the targets",0.15,config/experiments.json,main.eps_matched
+epsilon_smallest,App. E,smallest relative distance,0.08,config/experiments.json,main.eps
+epsilon_largest,App. E,largest relative distance,0.30,config/experiments.json,main.eps
+tau_mismatch_main,App. A,"largest deviation of tau from its target, main comparison, %",0.4,results/summaries/placement_effects.csv: tau,max |tau/tau* - 1|
+tau_mismatch_discount,App. A,"largest deviation of tau from its target, discounting rules, %",0.5,data/discount/*/extinction_times.csv.gz,max |tau/tau* - 1|
+shortening,"abstract, VI A","shortening of the mean extinction time at matched extinction time, %",38-49,"results/summaries/placement_effects.csv: y, extinction time","100 y, range over five rules and six conditions"
+rule_spread,VI A,"largest difference between the effects of two rules within a condition, percentage points (text: at most five)",5.0,"results/summaries/placement_effects.csv: y, extinction time","largest minus smallest y of the five rules, maximum over six conditions"
+divided_runs,Table II,runs per start of the divided clusters and of the torus,"200,000",results/timing_scope/cells.csv: runs,value
+one_percent_exchanged,IV D,"part of the effect removed when 1% of the edges are exchanged, % (text: about a quarter)",22-25,"results/timing_scope/N_types.csv: y_pooled (torus), y_graph_mean (altered graphs)","1 - y(rew1)/y(torus), y(rew1) the mean over 20 graphs; range over three rules"
+random_regular,IV D,"shortening on random regular graphs, %",4-5,"results/timing_scope/N_types.csv: y_graph_mean, rrg","100 y, mean over 20 graphs; range over three rules"
+growth_gap,App. G,"largest relative difference of a between the starts after 20 steps (40 in slow), % (text: within about 4%)",4.0,"results/timing_scope/series.csv.gz: new_C, n_C, new_R, n_R",max |a_C/a_R - 1| over four rules and six conditions
+first_step_log_ratio,App. G,"log ratio after the first step (OR, base, L = 160)",0.51,results/timing_scope/series.csv.gz: ln_nR_over_nC at t = 1,value
+late_deficit_or_base,App. G,"late deficit (OR, base, L = 160)",2.00,results/timing_scope/cells.csv: lB,value
+late_deficit_factor,V,the same as a factor in active sites,7-16,results/timing_scope/cells.csv: lB,"exp, range"
+settled_by_rule,App. G,"step from which the log ratio is settled within the window, each of the four rules separately, % of the target",15-24,results/timing_scope/cells.csv: t_amp_window_steps,"100 t_s/tau*, range over 24 cells"
+realized_when_settled,V,"largest part of Delta T realized when the log ratio has settled, % (text: at most about 0.1%)",0.1,results/timing_scope/series.csv.gz: dT_so_far; results/timing_scope/cells.csv: dT_steps; results/timing_scope/M_prediction_common.csv: t_amp_common_window_steps,maximum over 24 cells
+half_realized,V,"step at which half of Delta T is realized, % of the target (text: about three quarters)",73-79,results/timing_scope/cells.csv: t_life50_steps,range over 24 cells
+first_step_runs,Fig. 17 caption,one-step runs per start,"10,000",config/experiments.json,main.first_step_runs / 2 starts
+xor_or_percent,VI C,"XOR:OR at matched extinction time, %",6,results/summaries/contrasts_main.csv: contrast_percent,all six values round to this
+switch_step_share,"App. G, Suppl. Sec. SII","a switch after 20 steps in base or 40 in slow, % of the target",15,"results/summaries/placement_effects.csv: tau, distance",100 s/tau*
+switch_covered,Suppl. Sec. SII,share of the distance in the late deficit covered at these switches (text: about nine tenths),0.88-0.92,"results/timing_scope/W_position.csv: position, lB",range over two settings and two directions
+switch_first_step,Suppl. Sec. SII,the same for a switch after the first step (text: less than a fifth),0.11-0.19,"results/timing_scope/W_position.csv: position, lB",range over two settings and two directions
+switch_comparisons,"Suppl. Fig. S2 caption, Suppl. Table S1 caption","comparisons for which the intervals of the switched runs are adjusted, per quantity: 24 runs with a switch between OR and XOR, each compared with the first and with the second rule throughout",48,"results/timing_scope/counts.csv: comparisons, W_differences; results/timing_scope/W_differences.csv: rows with kind and role primary, quantity lB",24 switched runs times two references; the open symbols of Fig. S2 use the 24 comparisons with reference 'first rule throughout'
+equal_beta_xor,Suppl. Sec. SII,"y of XOR at the adoption probability matched for OR (base, L = 160)",0.357,"results/timing_scope/W_rule_and_rate.csv: value_a, y",value
+equal_beta_or,Suppl. Sec. SII,y of OR there,0.419,"results/timing_scope/W_rule_and_rate.csv: value_b, y",value
+equal_beta_points,"App. E, VI D","y of OR minus y of the other rule there, percentage points",3.7-14.4,"results/calibrated_equal/E_contrasts.csv: difference_pp, y",range over four rules and six conditions
+equal_beta_comparisons,Fig. 12 caption,comparisons with OR at equal adoption probability,24,results/calibrated_equal/E_contrasts.csv,rows with quantity y
+discount_runs,Fig. 7 caption,runs per start of the discounting rules,"800,000",config/experiments.json,discount.extinction_time_runs
+xor_calibrated,VI D,"size of the contrasts of XOR with the four calibrated rules, %",1-3,results/summaries/discount_contrasts.csv: contrast_percent,range over four rules and six conditions
+decay_rates_of_starts,App. G,"largest relative difference between the decay rates of the two starts in the window, % (text: at most 0.9%)",0.9,"results/timing_scope/cells.csv: lamC_per_step, lam_per_step",maximum over 24 cells
+step_limit,App. A,largest number of steps,"131,072",config/experiments.json,step_limit
+grid_runs,App. A,runs per start at each of the five adoption probabilities around a target,"40,000",config/experiments.json,discount.grid
+calibration_lattice,App. A,lattice of the runs used for calibration,512,config/experiments.json,main.fade_calibration
+calibration_steps,App. A,their number of steps,1500,config/experiments.json,main.fade_calibration
+calibration_runs,App. A,their number,16,config/experiments.json,main.fade_calibration
+calibration_beta_offset,App. A,"largest distance of their adoption probability from the preliminary estimate of the critical point of XOR, % (the text gives the bound, within 1.2%)",1.13,data/main/*/critical_*.csv.gz (preliminary cells),max |beta/estimate - 1|
+decay_runs,App. E,decay runs per adoption probability,96,config/experiments.json,main.critical
+spreading_runs,App. E,spreading runs per adoption probability,"40,000",config/experiments.json,main.critical
+critical_grid_points,App. E,adoption probabilities per estimate (printed as nine),9,config/experiments.json,main.critical
+critical_grid_half_width,App. E,"half-width of their range, %",1,config/experiments.json,main.critical
+decay_window_larger,App. E,"window of decay runs, larger lattice",8192,config/experiments.json,main.critical
+decay_window_smaller,App. E,window of decay runs on the smaller lattice and of spreading runs,4096,config/experiments.json,main.critical
+bootstrap_resamples,App. E,bootstrap resamples,2000,config/experiments.json,main.critical
+larger_lattice,App. E,"larger lattice of the critical-point runs, base and slow",512,config/experiments.json,main.base.critical_L
+larger_lattice_long,App. E,"larger lattice of the critical-point runs, long",1024,config/experiments.json,main.long.critical_L
+systematic_shift,App. E,"largest d_r, %",0.26,results/summaries/critical_points.csv: systematic_shift_percent,maximum over five rules and three settings
+shortening_distance,App. E,"shortening at matched distance, %",37-49,"results/summaries/placement_effects.csv: y, distance","100 y, range over five rules and six conditions"
+rule_spread_distance,App. E,"largest difference between two rules within a condition at matched distance, percentage points (text: up to six)",5.9,"results/summaries/placement_effects.csv: y, distance",maximum over six conditions
+y_or_smallest_epsilon,App. E,"y of OR at epsilon = 0.08, base, L = 160",0.49,results/summaries/placement_effects_by_distance.csv: y,value
+y_or_largest_epsilon,App. E,"y of OR at epsilon = 0.30, base, L = 160",0.30,results/summaries/placement_effects_by_distance.csv: y,value
+equal_beta_inside_points,App. E,"points of COIN, XOR, FADE and LOSS at the eight distances whose adoption probability lies within the range covered by OR in the same condition (printed as Fifty)",50,"results/summaries/placement_effects_by_distance.csv: y, beta","count over four rules, eight distances and six conditions with min beta(OR) <= beta <= max beta(OR)"
+equal_beta_inside_below,App. E,"of these points, the number whose y lies below the straight-line interpolation of y of OR in beta (text: all of them)",50,"results/summaries/placement_effects_by_distance.csv: y, beta",count
+main_contrasts,App. F,contrasts of the main comparison in one group,84,config/experiments.json,main.contrasts
+z_main,App. F,their normal quantile,3.434,config/experiments.json,normal quantile at 1 - 0.05/84/2
+discount_contrasts,App. F,contrasts of the discounting rules in one group,66,config/experiments.json,discount.contrasts
+z_discount,App. F,their normal quantile,3.368,config/experiments.json,normal quantile at 1 - 0.05/66/2
+window_shift,App. G,largest change of the late deficit when the window is moved to 0.3-0.6 or 0.6-1 of the target (text: about 0.01 at most),0.01,"results/timing_scope/cells.csv: early_lB, late_lB, lB",maximum over 24 cells
+accumulation,App. G,largest difference between the sum of the measured terms and the log ratio up to the end of the window (text: within 0.011),0.011,"results/timing_scope/series.csv.gz: growth, ln_nR_over_nC",maximum over 24 cells
+lead_time_excess_256,App. G,"excess of the mean predicted y (lead-time estimate) over the mean observed y of the four rules, k = 256, %",8-9,"results/timing_scope/M_prediction_common.csv: predicted_over_observed, L = 160",range over three settings
+lead_time_excess_1024,App. G,"the same excess for k = 1024, % (text: about 4%)",4-4,"results/timing_scope/M_prediction_common.csv: predicted_over_observed, L = 320",range over three settings
+first_step_a_random_3,App. G,"adoptions per active site in the first step, random start, three digits (OR, base, L = 160)",0.750,"results/timing_scope/series.csv.gz: new_R, n_R at t = 0",new_R/n_R
+first_step_a_clustered_3,App. G,"the same, clustered start",0.053,"results/timing_scope/series.csv.gz: new_C, n_C at t = 0",new_C/n_C
+rule_alone_y_or_then_xor,Suppl. Sec. SII,"y after a switch of the rule alone from OR to XOR after 10 steps, at the adoption probability matched for OR (base, L = 160)",0.347,results/timing_scope/cells.csv: y of W-base-OR2XOR-s10@OR,value
+rule_alone_y_xor_then_or,Suppl. Sec. SII,the same for XOR followed by OR,0.430,results/timing_scope/cells.csv: y of W-base-XOR2OR-s10@OR,value
+window_start_share,Suppl. Sec. SIII,"difference in the log ratio between XOR and a calibrated rule when the window begins, as a share of the difference in the late deficit",0.91-1.17,"results/calibrated_equal/D_fixed_times.csv: share, window start",range over four rules and six conditions
+early_share_total,Suppl. Sec. SIII,"the same after 10 steps (20 in slow), rules with the total transmission of XOR",1.3-1.6,"results/calibrated_equal/D_fixed_times.csv: share, early",range over two rules and six conditions
+early_share_delta,Suppl. Sec. SIII,"the same, rules with the mean placement discount of XOR",0.91-1.19,"results/calibrated_equal/D_fixed_times.csv: share, early",range over two rules and six conditions
+early_resolved_total,Suppl. Sec. SIII,comparisons of the first kind in which the departure from the final value is resolved (of 12),11,"results/calibrated_equal/D_fixed_times.csv: classification, early",count of rows classified as beyond or short of the final value
+early_resolved_delta,Suppl. Sec. SIII,the same for the second kind (of 12; printed as one),1,"results/calibrated_equal/D_fixed_times.csv: classification, early",count of rows classified as beyond or short of the final value
+window_start_share_y,Suppl. Sec. SIII,"part of the difference in y between XOR and a calibrated rule realized when the window begins, %",10-43,"results/calibrated_equal/D_course.csv: share; rows with quantity y, time window start","100 share, range over four rules and six conditions"
+target_divided,App. H,"target of the divided clusters (L = 320, k = 1024), steps",168.8,results/timing_scope/cells.csv: tau_target of G-*,value
+target_graphs,App. H,"target of the altered graphs (L = 160, k = 256), steps",128.8,results/timing_scope/cells.csv: tau_target of N-*,value
+y_or_16_clusters,App. H,"y of OR for 16 clusters, where the mean fraction of active neighbors of an initially active site is about 0.82",0.26,"results/timing_scope/N_beside_G.csv: y, inner_share; point M=16",value; inner_share = 0.82
+y_or_one_percent_exchanged,App. H,"y of OR on the torus with 1% of the edges exchanged, at about the same fraction",0.31,"results/timing_scope/N_beside_G.csv: y, inner_share; point rew1",mean over 20 graphs; inner_share = 0.82
+delta_calibrated_difference,App. I,largest difference between delta of FADE_delta or COIN_delta and delta of XOR in the one-step runs that give the reported delta (text: about 0.003 or less),0.003,results/summaries/discount_rules.csv: delta,max |delta - delta_XOR| over two rules and six conditions
+delta_gap,App. I,smallest distance between delta of XOR and the possible values of delta of a nonincreasing sequence with its total transmission (text: at least 0.13),0.13,"results/summaries/nonincreasing_discounts.csv: lowest_delta, delta_XOR",minimum of lowest_delta - delta_XOR over six conditions
+clusters_met_random,Fig. 1(a),mean number of ancestor clusters met by 1024 random sites at mu t = 4,3.3,results/figure_values/fig1a_mean_overlaps.csv,b(t) H_A
+clusters_met_cluster,Fig. 1(a),the same for a compact cluster of 1024 sites,0.6,results/figure_values/fig1a_mean_overlaps.csv,b(t) H_A
+k_eff_contact,"abstract, I, IV A, Fig. 1 caption","effective number of independent seeds of 16384 clustered seeds at the median extinction time, contact process, three digits",2170,results/ancestor_clusters/effective_seeds.csv: k_eff,ln(1/2)/ln[1 - S1(t)] at the median t of T_C
+k_eff_contact_predicted,IV A,"the same, predicted",2150,results/ancestor_clusters/effective_seeds.csv: k_eff_pred,value
+k_eff_or,IV A,"effective number of independent seeds of 16384 clustered seeds, OR, three digits",980,results/ancestor_clusters/effective_seeds.csv: k_eff,value
+k_eff_or_predicted,IV A,"the same, predicted",987,results/ancestor_clusters/effective_seeds.csv: k_eff_pred,value
+mean_activity,IV A,"largest relative deviation of the mean activity of clustered starts from rho_full H_C at 50 times, % (text: within 1.5%)",1.46,results/ancestor_clusters/equal_times.csv: activity_ratio,"maximum over two models, five sizes and five times"
+equal_times_sets,App. D,surviving dual sets behind H_C at each time,"100,000",ancestor_clusters/equal_times.py: SETS,"value of the constant, repeated in text_numbers.py"
+extinction_64,IV A,"largest difference between P(T_C <= t) and exp(-b H_C) at these times, k = 64 (text: up to 0.08)",0.084,results/ancestor_clusters/equal_times.csv: difference,maximum
+extinction_4096,IV A,"the same, k >= 4096 (text: less than 0.005)",0.0048,results/ancestor_clusters/equal_times.csv: difference,maximum
+gap_contact_4,App. D,"largest difference between P(T_C <= t) and the distribution for k_eff(1/2) independent seeds, k = 16384, contact process, four digits",0.0063,results/ancestor_clusters/gap_sampling.csv: largest_gap,value
+gap_or_4,App. D,"the same, OR",0.0109,results/ancestor_clusters/gap_sampling.csv: largest_gap,value
+gap_sampling_contact,App. D,"size of this difference that sampling alone exceeds in 5% of cases, contact process",0.0057,results/ancestor_clusters/gap_sampling.csv: sampling_95,95% quantile of 2000 samples
+gap_sampling_or,App. D,"the same, OR",0.0097,results/ancestor_clusters/gap_sampling.csv: sampling_95,95% quantile of 2000 samples
+averaging_change,App. D,"largest change of a predicted probability if the exponential instead of H_A is averaged over starts, in units of 1e-4 (text: less than 1e-4)",0.95,"results/ancestor_clusters/average_in_exponent.csv: largest_change, largest_change_direct",maximum over seven types of start
+averaging_variation,App. D,"largest coefficient of variation of H_A between starts of one type, % (text: at most 2%)",1.88,results/ancestor_clusters/average_in_exponent.csv: variation_of_H,maximum
+rule_pairs_sign_of_D,VI E,pairs of rules whose contrast has the sign of the difference of D,61,"results/ancestor_clusters/late_form.csv: dD, measured",count
+late_form_signs,App. D,pairs of rules with the right sign if b(t) is replaced by its late form,61,"results/ancestor_clusters/late_form.csv: predicted_late_form, measured",count
+late_form_error,App. D,"root-mean-square error of the contrasts of XOR in this case, percentage points",0.8,results/ancestor_clusters/late_form.csv,18 contrasts; the other 45 give the same rounded value
+xor_exponent_excess,App. D,"excess of -ln P(T_C <= t) over k b(t) at the median, XOR, k = 16384, %",13,results/ancestor_clusters/area_law_clusters.csv: ratio,value
+slope_range_corrected,App. D,"slope of D with ln(1/epsilon) for other choices, with the correction",0.873-0.885,results/ancestor_clusters/slope_choices.csv: slope,range
+slope_range_plain,App. D,the same without the correction,0.897-0.915,results/ancestor_clusters/slope_choices.csv: slope,range
+k_eff_departure_64,App. D,"largest departure of k_eff(u) from its value at the median, u between 5% and 95%, k = 64, % (text: up to about 30%)",31,results/ancestor_clusters/effective_seeds.csv: ln_k_eff_deviation,"100 [exp(value) - 1], maximum over contact process, OR and XOR"
+k_eff_departure_16384,App. D,"the same, k = 16384 (text: a few percent)",3-5,results/ancestor_clusters/effective_seeds.csv: ln_k_eff_deviation,"range over contact process, OR and XOR"
+size_distribution_times,"Fig. 2 caption, App. D","mu t at which the distribution of N is shown, contact process and OR","5.8, 5.2","results/ancestor_clusters/ancestor_clusters.csv: mu_t, representative",value
+mean_ancestor_cluster,IV A,"mean size of an ancestor cluster, contact process and OR","8, 19",results/ancestor_clusters/laws.csv: D,exp(D)
+prediction_large_clusters,IV B,largest deviation of the predicted mu Delta T for k >= 4096 (text: within 0.04),0.034,results/ancestor_clusters/no_fit.csv: diff,maximum
+prediction_xor,IV B,"largest deviation for XOR with the geometric factor of OR, k >= 256 (text: within 0.06)",0.052,"results/ancestor_clusters/xor_size.csv: mudT, mudT_pred",maximum
+mean_cluster_closest,IV C,mean size of an ancestor cluster of the contact process at epsilon = 0.01,94,results/ancestor_clusters/contact_distance.csv: D,exp(D)
+slope_corrected,IV C,"slope of D with ln(1/epsilon), with a correction linear in epsilon",0.877,results/ancestor_clusters/distance_fits.csv: slope,value
+prediction_divided,IV D,"largest deviation of the predicted y for divided clusters, percentage points (text: at most 0.7)",0.69,"results/ancestor_clusters/no_fit.csv: y, y_pred, series divided",maximum over 4 to 256 clusters
+rule_pairs,"VI E, Fig. 8","pairs of rules within a setting, all three settings together",63,results/ancestor_clusters/rule_pairs.csv: rows,count
+rule_pairs_wrong_sign,VI E,"of these, the number whose contrast has another sign than predicted (printed as one)",1,"results/ancestor_clusters/rule_pairs.csv: measured, predicted",count
+rule_pairs_standard_error,Fig. 8 caption,"standard error of the predicted contrasts, percentage points",0.2,results/ancestor_clusters/rules_no_cluster.csv: contrast_pred_se,mean over 18 contrasts
+calibration_error,App. A,"largest standard error that the sampling error of f and h adds to the logarithm of the ratio of effects in a contrast of XOR, times 100 (text: at most 0.03%)",0.021,results/ancestor_clusters/calibration_error.csv: calibration_se_percent,maximum over four rules and six conditions
+dual_set_times,App. B,number of times at which dual sets were sampled for Fig. 6(a),12,results/ancestor_clusters/early_identity.csv,rows
+lattice_agreement,App. D,"largest mean difference of b(t) between two lattice sizes with L >= 40, % (text: within 3%)",2.2,results/ancestor_clusters/area_law.csv: mean,maximum
+D_two_estimates,App. D,largest difference between the two estimates of D (text: at most 0.03),0.024,"results/ancestor_clusters/laws.csv: D, DS",maximum over 31 cases
+D_drift,App. D,largest change of D between the two halves of the window (text: at most 0.04),0.031,results/ancestor_clusters/laws.csv: D_drift,maximum over 31 cases
+ln_mean_N,App. D,"ln E[N] of the sampled ancestor clusters, contact process and OR","2.10, 2.96","results/ancestor_clusters/ancestor_clusters.csv: ln_mean_N, representative",value
+late_ln_ratio,App. D,"late value of ln[S1(t)/b(t)], contact process and OR","2.09, 2.94",results/ancestor_clusters/laws.csv: DS,value
+accuracy,App. D,"largest deviation of the predicted mu Delta T for k >= 256, divided clusters excluded (text: below 0.09)",0.089,results/ancestor_clusters/no_fit.csv: diff,maximum over 46 cases
+accuracy_both_starts,App. D,the same if the random start is predicted as well (text: 0.10),0.10,results/ancestor_clusters/no_fit.csv: diff_both,maximum over 46 cases
+contrast_error,App. D,"root-mean-square error of the contrasts with XOR, percentage points",0.5,"results/ancestor_clusters/rules_no_cluster.csv: contrast, contrast_pred",18 contrasts
+contrast_error_common_time,App. D,the same with a common E[T_R] in each setting,0.7,results/ancestor_clusters/rules_no_cluster.csv: contrast_common_tau,18 contrasts
+critical_point_OR_base,Table V,"estimated critical point of OR, base (statistical error of the last digit)",0.050040(5),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_OR_long,Table V,"estimated critical point of OR, long (statistical error of the last digit)",0.014141(1),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_OR_slow,Table V,"estimated critical point of OR, slow (statistical error of the last digit)",0.018816(3),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_COIN_base,Table V,"estimated critical point of COIN, base (statistical error of the last digit)",0.054940(5),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_COIN_long,Table V,"estimated critical point of COIN, long (statistical error of the last digit)",0.016266(1),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_COIN_slow,Table V,"estimated critical point of COIN, slow (statistical error of the last digit)",0.020756(3),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_XOR_base,Table V,"estimated critical point of XOR, base (statistical error of the last digit)",0.059072(6),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_XOR_long,Table V,"estimated critical point of XOR, long (statistical error of the last digit)",0.017856(1),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_XOR_slow,Table V,"estimated critical point of XOR, slow (statistical error of the last digit)",0.022353(4),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_LOSS_base,Table V,"estimated critical point of LOSS, base (statistical error of the last digit)",0.058560(6),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_LOSS_long,Table V,"estimated critical point of LOSS, long (statistical error of the last digit)",0.018360(2),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_LOSS_slow,Table V,"estimated critical point of LOSS, slow (statistical error of the last digit)",0.021983(3),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_FADE_base,Table V,"estimated critical point of FADE, base (statistical error of the last digit)",0.058717(7),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_FADE_long,Table V,"estimated critical point of FADE, long (statistical error of the last digit)",0.017682(1),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+critical_point_FADE_slow,Table V,"estimated critical point of FADE, slow (statistical error of the last digit)",0.022240(3),"results/summaries/critical_points.csv: beta_c, statistical_error_percent",estimate and statistical error
+target_base_160,"Table V, Fig. 6 caption, App. H, Suppl. Fig. S2 caption","target of extinction-time matching, base, L = 160",135.2,"results/summaries/placement_effects.csv: tau, distance",geometric mean over the five rules
+target_long_160,Table V,"target of extinction-time matching, long, L = 160",128.2,"results/summaries/placement_effects.csv: tau, distance",geometric mean over the five rules
+target_slow_160,"Table V, Suppl. Fig. S2 caption","target of extinction-time matching, slow, L = 160",267.4,"results/summaries/placement_effects.csv: tau, distance",geometric mean over the five rules
+target_base_320,"Table V, App. H","target of extinction-time matching, base, L = 320",177.0,"results/summaries/placement_effects.csv: tau, distance",geometric mean over the five rules
+target_long_320,Table V,"target of extinction-time matching, long, L = 320",168.5,"results/summaries/placement_effects.csv: tau, distance",geometric mean over the five rules
+target_slow_320,Table V,"target of extinction-time matching, slow, L = 320",351.4,"results/summaries/placement_effects.csv: tau, distance",geometric mean over the five rules
+beta_OR_base_160,Table V,"adoption probability of OR in the main comparison, base, L = 160",0.042823,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_OR_long_160,Table V,"adoption probability of OR in the main comparison, long, L = 160",0.012109,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_OR_slow_160,Table V,"adoption probability of OR in the main comparison, slow, L = 160",0.016110,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_OR_base_320,Table V,"adoption probability of OR in the main comparison, base, L = 320",0.042808,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_OR_long_320,Table V,"adoption probability of OR in the main comparison, long, L = 320",0.012105,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_OR_slow_320,Table V,"adoption probability of OR in the main comparison, slow, L = 320",0.016103,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_COIN_base_160,Table V,"adoption probability of COIN in the main comparison, base, L = 160",0.046651,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_COIN_long_160,Table V,"adoption probability of COIN in the main comparison, long, L = 160",0.013807,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_COIN_slow_160,Table V,"adoption probability of COIN in the main comparison, slow, L = 160",0.017615,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_COIN_base_320,Table V,"adoption probability of COIN in the main comparison, base, L = 320",0.046654,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_COIN_long_320,Table V,"adoption probability of COIN in the main comparison, long, L = 320",0.013807,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_COIN_slow_320,Table V,"adoption probability of COIN in the main comparison, slow, L = 320",0.017620,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_XOR_base_160,Table V,"adoption probability of XOR in the main comparison, base, L = 160",0.049915,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_XOR_long_160,Table V,"adoption probability of XOR in the main comparison, long, L = 160",0.015099,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_XOR_slow_160,Table V,"adoption probability of XOR in the main comparison, slow, L = 160",0.018884,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_XOR_base_320,Table V,"adoption probability of XOR in the main comparison, base, L = 320",0.049928,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_XOR_long_320,Table V,"adoption probability of XOR in the main comparison, long, L = 320",0.015101,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_XOR_slow_320,Table V,"adoption probability of XOR in the main comparison, slow, L = 320",0.018892,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_LOSS_base_160,Table V,"adoption probability of LOSS in the main comparison, base, L = 160",0.050052,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_LOSS_long_160,Table V,"adoption probability of LOSS in the main comparison, long, L = 160",0.015689,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_LOSS_slow_160,Table V,"adoption probability of LOSS in the main comparison, slow, L = 160",0.018802,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_LOSS_base_320,Table V,"adoption probability of LOSS in the main comparison, base, L = 320",0.050038,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_LOSS_long_320,Table V,"adoption probability of LOSS in the main comparison, long, L = 320",0.015687,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_LOSS_slow_320,Table V,"adoption probability of LOSS in the main comparison, slow, L = 320",0.018794,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_FADE_base_160,Table V,"adoption probability of FADE in the main comparison, base, L = 160",0.049526,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_FADE_long_160,Table V,"adoption probability of FADE in the main comparison, long, L = 160",0.014900,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_FADE_slow_160,Table V,"adoption probability of FADE in the main comparison, slow, L = 160",0.018745,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_FADE_base_320,Table V,"adoption probability of FADE in the main comparison, base, L = 320",0.049543,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_FADE_long_320,Table V,"adoption probability of FADE in the main comparison, long, L = 320",0.014907,"results/summaries/placement_effects.csv: beta, extinction time",value
+beta_FADE_slow_320,Table V,"adoption probability of FADE in the main comparison, slow, L = 320",0.018752,"results/summaries/placement_effects.csv: beta, extinction time",value
+f_FADE_base,Table V,"f of FADE, base",0.8143,results/summaries/discount_rules.csv: parameter,calibration
+f_FADE_long,Table V,"f of FADE, long",0.7205,results/summaries/discount_rules.csv: parameter,calibration
+f_FADE_slow,Table V,"f of FADE, slow",0.8105,results/summaries/discount_rules.csv: parameter,calibration
+f_FADE_delta_base,Table V,"f of FADE_delta, base",0.3585,results/summaries/discount_rules.csv: parameter,calibration
+f_FADE_delta_long,Table V,"f of FADE_delta, long",0.1773,results/summaries/discount_rules.csv: parameter,calibration
+f_FADE_delta_slow,Table V,"f of FADE_delta, slow",0.3584,results/summaries/discount_rules.csv: parameter,calibration
+h_COIN_delta_base,Table V,"h of COIN_delta, base",0.4177,results/summaries/discount_rules.csv: parameter,calibration
+h_COIN_delta_long,Table V,"h of COIN_delta, long",0.4959,results/summaries/discount_rules.csv: parameter,calibration
+h_COIN_delta_slow,Table V,"h of COIN_delta, slow",0.4178,results/summaries/discount_rules.csv: parameter,calibration
+h_COIN_tot_base,Table V,"h of COIN_tot, base",0.1574,results/summaries/discount_rules.csv: parameter,calibration
+h_COIN_tot_long,Table V,"h of COIN_tot, long",0.2186,results/summaries/discount_rules.csv: parameter,calibration
+h_COIN_tot_slow,Table V,"h of COIN_tot, slow",0.1599,results/summaries/discount_rules.csv: parameter,calibration

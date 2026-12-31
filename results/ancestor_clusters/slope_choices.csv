@@ -1,0 +1,21 @@
+choice,term_linear_in_epsilon,points,slope,slope_se
+as in the paper,True,9,0.8773707289,0.005760718167
+equal weights,True,9,0.8749468637,
+first half of the fit window,True,9,0.8780495089,0.005760718167
+second half of the fit window,True,9,0.8819116522,0.005760718167
+without the 1 closest,True,8,0.8790690906,0.006685697777
+without the 1 farthest,True,8,0.8729510984,0.008487067874
+without the 2 closest,True,7,0.8848836463,0.008374992267
+without the 2 farthest,True,7,0.8769464528,0.01162110645
+critical point shifted by -3e-05,True,9,0.8765681839,0.005755455069
+critical point shifted by +3e-05,True,9,0.8781731485,0.00576598081
+as in the paper,False,9,0.9082896228,0.001902666893
+equal weights,False,9,0.9022777746,
+first half of the fit window,False,9,0.9089263594,0.001902666893
+second half of the fit window,False,9,0.9062114918,0.001902666893
+without the 1 closest,False,8,0.9105114389,0.002055540438
+without the 1 farthest,False,8,0.901512477,0.002420671258
+without the 2 closest,False,7,0.9145557108,0.002361113606
+without the 2 farthest,False,7,0.8972447753,0.002794461389
+critical point shifted by -3e-05,False,9,0.9078747715,0.001901801757
+critical point shifted by +3e-05,False,9,0.9087042345,0.001903531592
